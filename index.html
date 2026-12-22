@@ -1,0 +1,1716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyTrail: Free Animated Mouse Cursor Trail for Windows</title>
+<meta name="description" content="HyTrail is a free, open-source Windows app that adds a glowing animated mouse cursor trail and a draw-on-screen mode. Try it live in your browser.">
+<meta name="keywords" content="HyTrail, HyTrails, Hy Trail, mouse cursor trail, animated cursor trail, cursor trail effect for Windows, glowing cursor, draw on screen, screen annotation, cursor highlighter">
+<meta name="author" content="HyTrail">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#15161d">
+<link rel="canonical" href="https://hytrails.github.io/">
+<link rel="alternate" hreflang="en" href="https://hytrails.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://hytrails.github.io/">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HyTrail">
+<meta property="og:title" content="HyTrail: Free Animated Mouse Cursor Trail for Windows">
+<meta property="og:description" content="A glowing, animated cursor trail and a draw-on-screen mode for Windows 10 and 11. Free and open source. Try it in your browser.">
+<meta property="og:url" content="https://hytrails.github.io/">
+<meta property="og:image" content="https://hytrails.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HyTrail logo with the text Animated Mouse Cursor Trail for Windows">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HyTrail: Free Animated Mouse Cursor Trail for Windows">
+<meta name="twitter:description" content="A glowing, animated cursor trail and a draw-on-screen mode for Windows 10 and 11. Free and open source.">
+<meta name="twitter:image" content="https://hytrails.github.io/og-image.png">
+<meta name="twitter:image:alt" content="HyTrail logo with the text Animated Mouse Cursor Trail for Windows">
+<style>
+:root{
+  color-scheme:light;
+  --paper:#EEF0F6; --paper-2:#E5E8F1; --white:#fff;
+  --ink:#171A2B; --muted:#535A72; --rule:#CFD4E3;
+  --accent:#5B4BFF; --accent-ink:#4637E6;
+  --d-bg:#12141A; --d-panel:#1A1D25; --d-hover:#232733; --d-line:#2B303C; --d-track:#2E3340;
+  --d-text:#E9EBF1; --d-muted:#8A90A2; --d-accent:#6C5CFF; --d-accent2:#3DB8FF;
+  --font:"Segoe UI Variable Text","Segoe UI Variable","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --display:"Segoe UI Variable Display","Segoe UI Variable","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"Cascadia Mono","SF Mono",Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--font);-webkit-font-smoothing:antialiased}
+img,svg,canvas{display:block;max-width:100%}
+a{color:var(--accent-ink);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:6px;z-index:100}
+.skip:focus{top:12px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.narrow{max-width:46rem}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(238,240,246,.9);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:1.5rem;height:60px}
+.brand{display:flex;align-items:center;gap:.6rem;font:600 1.15rem var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.brand img{width:28px;height:28px;border-radius:7px}
+.top nav{margin-left:auto;display:flex;gap:1.5rem}
+.top nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.top nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:0 1.35rem;border-radius:10px;border:1px solid transparent;font:600 1rem var(--font);text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#4A3AF0}
+.btn-quiet{background:transparent;border-color:#B5BBD0;color:var(--ink)}
+.btn-quiet:hover{background:var(--paper-2)}
+.btn-sm{min-height:38px;padding:0 1rem;font-size:.92rem;border-radius:8px}
+
+/* hero */
+.hero{padding:clamp(32px,5vw,64px) 0 clamp(24px,3vw,36px)}
+h1{margin:0;font:650 clamp(2.2rem,4.6vw,3.8rem)/1.06 var(--display);letter-spacing:-.04em;max-width:15em;text-wrap:balance}
+.hero-row{display:grid;grid-template-columns:minmax(0,38rem) auto;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-top:1.3rem}
+.lead{margin:0;font-size:1.14rem;line-height:1.55;color:var(--muted);max-width:38rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.cta-note{grid-column:1/-1;margin:.3rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* section rhythm */
+.sec{padding:clamp(52px,8vw,104px) 0}
+.sec.tint{background:var(--paper-2)}
+h2{margin:0 0 .9rem;font:650 clamp(1.7rem,3.4vw,2.5rem)/1.12 var(--display);letter-spacing:-.03em;text-wrap:balance}
+h3{margin:0 0 .35rem;font:620 1.12rem/1.3 var(--display);letter-spacing:-.01em}
+.sec p{margin:0 0 1rem;max-width:44rem}
+.sec .sub{color:var(--muted);font-size:1.1rem}
+
+/* the demo monitor */
+.demo{padding:0 0 clamp(48px,7vw,88px)}
+.demo-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.5rem 2rem;margin-bottom:.9rem;padding-top:.5rem}
+.demo-head h2{margin:0}
+.demo-head p{margin:0;color:var(--muted);max-width:34rem;font-size:1rem}
+.monitor{border:1px solid #BCC2D6;border-radius:16px;padding:8px;background:#20232E;box-shadow:0 40px 70px -40px rgba(30,32,80,.55)}
+.desktop{position:relative;overflow:hidden;border-radius:9px;background:
+  radial-gradient(900px 520px at 78% 12%,#2A3270 0%,transparent 60%),
+  radial-gradient(700px 480px at 6% 100%,#0F5C73 0%,transparent 62%),#12141A;
+  height:clamp(620px,53vw,720px);cursor:default;touch-action:pan-y;user-select:none;-webkit-user-select:none;color:var(--d-text);font:400 14px/1.4 var(--font)}
+.desktop.pen{touch-action:none}
+#overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.fakecursor{position:absolute;left:0;top:0;z-index:31;pointer-events:none;width:20px;height:26px;opacity:0;will-change:transform}
+.armed-chip{position:absolute;z-index:32;top:14px;right:14px;padding:.35rem .75rem;border-radius:999px;background:rgba(108,92,255,.92);color:#fff;font:600 13px var(--font);opacity:0;transform:translateY(-6px);transition:opacity .15s,transform .15s;pointer-events:none}
+.armed-chip.on{opacity:1;transform:none}
+.toast{position:absolute;z-index:32;left:50%;bottom:62px;transform:translate(-50%,8px);padding:.55rem 1rem;border-radius:10px;background:#1A1D25;border:1px solid var(--d-line);color:var(--d-text);font:500 14px var(--font);opacity:0;transition:opacity .15s,transform .15s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* mock slide window */
+.slide{position:absolute;z-index:5;top:14px;bottom:58px;left:424px;right:14px;border-radius:10px;background:#F6F7FB;color:#1b1f33;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);overflow:hidden;display:flex;flex-direction:column}
+.slide-bar{height:34px;background:#E7E9F2;display:flex;align-items:center;padding:0 12px;font:500 12.5px var(--font);color:#4a5068;gap:.5rem;border-bottom:1px solid #D4D8E6}
+.slide-body{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:12px 28px;padding:clamp(18px,3vw,36px);align-items:center}
+.slide-body .st{font:650 clamp(1.5rem,2.6vw,2.2rem)/1.1 var(--display);letter-spacing:-.03em;color:#1b1f33;margin:0 0 .75rem}
+.slide-body p{margin:0;font-size:15px;color:#454c66;max-width:none}
+.slide-body svg{width:100%;height:auto;max-height:100%}
+
+/* mock HyTrail window (dark, mirrors the real app) */
+.win{position:absolute;z-index:6;left:14px;top:14px;bottom:58px;width:394px;border-radius:10px;background:var(--d-bg);border:1px solid var(--d-line);box-shadow:0 22px 50px -16px rgba(0,0,0,.75);display:flex;flex-direction:column;overflow:hidden;transition:opacity .15s,transform .15s}
+.win[hidden]{display:none}
+.win-title{flex:none;display:flex;align-items:center;gap:.5rem;height:34px;padding:0 4px 0 10px;font-size:12.5px;color:var(--d-muted)}
+.win-title img{width:16px;height:16px;border-radius:4px}
+.win-title .x{margin-left:auto;width:40px;height:30px;border:0;background:transparent;color:var(--d-muted);border-radius:6px;cursor:pointer;font:400 15px var(--font)}
+.win-title .x:hover{background:#C42B1C;color:#fff}
+.win-head{flex:none;display:flex;align-items:center;gap:12px;padding:4px 18px 12px}
+.win-head .t{font:600 20px var(--display);letter-spacing:-.01em;line-height:1.1}
+.win-head .s{font-size:12.5px;color:var(--d-muted);margin-top:2px}
+.win-head .grow{flex:1}
+.tabs{flex:none;display:flex;gap:4px;padding:0 18px;border-bottom:1px solid var(--d-line)}
+.tab{background:none;border:0;color:var(--d-muted);font:500 13.5px var(--font);padding:8px 10px 10px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab:hover{color:var(--d-text)}
+.tab[aria-selected=true]{color:var(--d-text);border-bottom-color:var(--d-accent)}
+.win-body{flex:1;overflow-y:auto;padding:14px 18px 10px;scrollbar-width:thin;scrollbar-color:#3A4050 transparent}
+.win-body::-webkit-scrollbar{width:10px}
+.win-body::-webkit-scrollbar-thumb{background:#3A4050;border-radius:5px;border:2px solid var(--d-bg)}
+.win-body::-webkit-scrollbar-thumb:hover{background:#5A6277}
+.win-foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 18px;border-top:1px solid var(--d-line);font-size:11.5px;color:var(--d-muted)}
+.pane[hidden]{display:none}
+.preview{position:relative;height:104px;border-radius:10px;background:#0C0E13;border:1px solid var(--d-line);overflow:hidden}
+.preview canvas{position:absolute;inset:0;width:100%;height:100%}
+.preview .pn{position:absolute;right:10px;bottom:8px;font-size:12px;color:var(--d-muted)}
+.sh{margin:16px 0 8px;font:600 11px var(--font);letter-spacing:.09em;color:var(--d-muted);text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--d-panel);border:1px solid var(--d-line);color:var(--d-text);border-radius:8px;padding:5px 11px;font:500 12.5px var(--font);cursor:pointer;transition:background-color .12s,border-color .12s}
+.chip:hover{background:var(--d-hover)}
+.chip[aria-pressed=true],.chip[aria-checked=true]{background:#2A2760;border-color:var(--d-accent)}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.sw{width:24px;height:24px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.sw:hover{transform:scale(1.1)}
+.sw[aria-pressed=true]{border-color:#fff}
+.hexrow{display:flex;gap:8px;margin-top:10px}
+.hexrow label{flex:1;min-width:0}
+.hexrow input{width:100%;min-width:0;background:var(--d-panel);border:1px solid var(--d-line);border-radius:8px;color:var(--d-text);padding:6px 9px;font:13px var(--mono)}
+.hexrow input:focus{outline:2px solid var(--d-accent);outline-offset:1px}
+.hexrow i{display:block;height:4px;border-radius:2px;margin-top:4px}
+.grid{display:grid;grid-template-columns:96px minmax(0,1fr) 46px;align-items:center;gap:9px 10px}
+.grid.sw2{grid-template-columns:1fr auto}
+.grid .l{font-size:13px;color:var(--d-muted)}
+.grid .v{font-size:12.5px;text-align:right;font-variant-numeric:tabular-nums}
+.kbd{font:12px var(--mono);background:#232733;border:1px solid #363C4B;border-bottom-width:2px;border-radius:6px;padding:2px 7px;color:var(--d-text)}
+.help{font-size:12.5px;color:var(--d-muted);line-height:1.5;margin:4px 0 10px}
+.card-title{font:600 15px var(--display);margin:0 0 4px}
+.warn{font-size:12px;color:#9AA0B2;background:var(--d-panel);border:1px solid var(--d-line);border-radius:8px;padding:9px 11px;margin-top:14px;line-height:1.5}
+
+/* dark switch + range */
+.switch{position:relative;width:38px;height:22px;flex:none}
+.switch input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer;z-index:1}
+.switch span{position:absolute;inset:0;border-radius:11px;background:var(--d-track);transition:background-color .15s}
+.switch span::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.switch input:checked+span{background:linear-gradient(90deg,var(--d-accent),var(--d-accent2))}
+.switch input:checked+span::after{transform:translateX(16px)}
+.switch input:focus-visible+span{outline:2px solid #9A8FFF;outline-offset:2px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:20px;background:transparent;margin:0;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--d-accent),var(--d-accent2)) 0/var(--p) 100% no-repeat,var(--d-track)}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:var(--d-track)}
+input[type=range]::-moz-range-progress{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--d-accent),var(--d-accent2))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#fff;border:0;margin-top:-6px;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:0;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+input[type=range]:focus-visible{outline:2px solid #9A8FFF;outline-offset:3px}
+
+/* taskbar and tray */
+.taskbar{position:absolute;z-index:20;left:0;right:0;bottom:0;height:44px;background:rgba(22,24,32,.92);border-top:1px solid var(--d-line);display:flex;align-items:center;padding:0 12px;gap:10px}
+.taskbar .start{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,var(--d-accent),var(--d-accent2));opacity:.9}
+.taskbar .penbtn{margin-left:12px}
+.tray{margin-left:auto;display:flex;align-items:center;gap:6px;position:relative}
+.tray-btn{width:34px;height:32px;border:0;border-radius:6px;background:transparent;display:grid;place-items:center;cursor:pointer}
+.tray-btn:hover,.tray-btn[aria-expanded=true]{background:#2A2F3C}
+.tray-btn img{width:18px;height:18px;border-radius:4px;transition:filter .2s,opacity .2s}
+.tray-btn.off img{filter:grayscale(1);opacity:.55}
+.clock{font-size:12px;color:var(--d-muted);padding:0 6px;font-variant-numeric:tabular-nums}
+.menu{position:absolute;right:0;bottom:44px;min-width:270px;background:#1E212B;border:1px solid #343A49;border-radius:10px;padding:5px;box-shadow:0 14px 34px -8px rgba(0,0,0,.7);z-index:40}
+.menu[hidden]{display:none}
+.menu button{white-space:nowrap;display:flex;width:100%;align-items:center;justify-content:space-between;gap:1rem;background:none;border:0;color:var(--d-text);text-align:left;padding:8px 10px;border-radius:6px;font:400 13.5px var(--font);cursor:pointer}
+.menu button:hover,.menu button:focus-visible{background:#2A2F3C}
+.menu .sep{height:1px;background:#343A49;margin:4px 6px}
+.menu .hint{font:11.5px var(--mono);color:var(--d-muted)}
+
+.demo-hint{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 2.5rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.demo-hint li{font-size:.98rem;color:var(--muted);line-height:1.5}
+.demo-hint strong{display:block;color:var(--ink);font:620 1rem var(--display);margin-bottom:.15rem}
+.key{font:.85em var(--mono);background:var(--white);border:1px solid #B9BFD3;border-bottom-width:2px;border-radius:6px;padding:.05em .45em;white-space:nowrap;color:var(--ink)}
+
+/* features as a spec list */
+.specs{margin:2.2rem 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.specs li{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:.4rem 3rem;padding:1.35rem 0;border-bottom:1px solid var(--rule)}
+.specs h3{margin:0}
+.specs p{margin:0;color:var(--muted);max-width:42rem}
+.steps{margin:1.6rem 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:0;max-width:46rem}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.6rem 1fr;padding:.95rem 0;border-top:1px solid var(--rule)}
+.steps li::before{content:counter(s);font:650 1.5rem/1.2 var(--display);color:var(--accent-ink)}
+.steps li:last-child{border-bottom:1px solid var(--rule)}
+.steps p{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem 4rem}
+.uses{margin:1.8rem 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 3rem}
+.uses h3{margin-bottom:.25rem}
+.uses p{margin:0;color:var(--muted);font-size:1rem}
+.tablewrap{overflow-x:auto;margin-top:1.6rem;border:1px solid var(--rule);border-radius:10px;background:var(--white)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:1rem}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child th,tr:last-child td{border-bottom:0}
+thead th{font:620 .98rem var(--display);background:var(--paper-2)}
+tbody th{font-weight:500;color:var(--muted);width:30%}
+.facts{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr);gap:.55rem 2rem;margin:1.6rem 0 0}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+.note{margin-top:1.4rem;padding:1rem 1.15rem;border-left:3px solid var(--accent);background:var(--white);border-radius:0 8px 8px 0;max-width:46rem}
+.note p{margin:0}
+
+/* faq */
+.faq{margin-top:1.6rem;max-width:50rem;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;padding:1.05rem 2.2rem 1.05rem 0;font:600 1.08rem/1.4 var(--display);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:.4rem;top:1.45rem;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg);top:1.7rem}
+.faq .a{padding:0 0 1.2rem;color:var(--muted);max-width:44rem}
+.faq .a p{margin:0 0 .7rem}
+
+footer{background:var(--ink);color:#C5CADB;padding:3rem 0 2.4rem;font-size:.96rem}
+footer a{color:#fff}
+footer .cols{display:flex;flex-wrap:wrap;gap:1.5rem 4rem;justify-content:space-between}
+footer .links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+footer p{margin:.9rem 0 0;max-width:46rem;color:#A6ACC2;font-size:.9rem}
+footer .brand{color:#fff}
+
+/* responsive */
+@media (max-width:1020px){
+  .win{width:350px}.slide{left:380px}
+  .slide-body{grid-template-columns:1fr}
+  .slide-body p{display:none}
+}
+@media (max-width:860px){
+  .top nav{display:none}.top .btn{margin-left:auto}
+  .hero-row{grid-template-columns:1fr}
+  .demo-hint,.two,.uses{grid-template-columns:1fr}
+  .specs li{grid-template-columns:1fr}
+  .desktop{height:auto;display:flex;flex-direction:column;padding:12px 12px 56px;gap:12px}
+  .slide,.win{position:relative;inset:auto;width:auto;height:auto}
+  .slide{min-height:250px}
+  .win{height:560px}
+  .slide-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .toast{bottom:56px}
+  .facts{grid-template-columns:1fr}
+  .facts dt{margin-top:.5rem}
+}
+@media (max-width:480px){.slide-body{grid-template-columns:1fr}.slide-body svg{max-height:170px}.grid{grid-template-columns:78px minmax(0,1fr) 42px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important}}
+
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "HyTrail",
+ "alternateName": [
+  "HyTrails",
+  "Hy Trail"
+ ],
+ "description": "HyTrail is a free, open-source Windows app that adds an animated, glowing mouse cursor trail and a draw-on-screen mode for teaching, presenting and screen recording.",
+ "applicationCategory": "DesktopEnhancementApplication",
+ "operatingSystem": "Windows 10, Windows 11",
+ "url": "https://hytrails.github.io/",
+ "downloadUrl": "https://github.com/HyTrails/HyTrail/releases",
+ "installUrl": "https://github.com/HyTrails/HyTrail/releases",
+ "image": "https://hytrails.github.io/og-image.png",
+ "screenshot": "https://hytrails.github.io/og-image.png",
+ "license": "https://opensource.org/license/mit",
+ "isAccessibleForFree": true,
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "HyTrails",
+  "url": "https://github.com/HyTrails"
+ },
+ "featureList": [
+  "Animated glowing mouse cursor trail on every monitor",
+  "Adjustable width, length, glow, linger, taper, follow and opacity",
+  "Solid, gradient and rainbow colors with eight presets",
+  "Sparks and high contrast options",
+  "Live preview in the settings window",
+  "Draw on screen with a shortcut and the right mouse button",
+  "Tray icon and global on/off shortcut",
+  "Start with Windows",
+  "Standalone installer with the .NET runtime included"
+ ],
+ "softwareRequirements": "Windows 10 version 1809 or newer, 64-bit"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "name": "HyTrail",
+ "alternateName": [
+  "HyTrails",
+  "Hy Trail"
+ ],
+ "url": "https://hytrails.github.io/",
+ "description": "Free animated mouse cursor trail effect and draw-on-screen tool for Windows.",
+ "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "HyTrails",
+ "url": "https://github.com/HyTrails",
+ "logo": "https://hytrails.github.io/og-image.png",
+ "sameAs": [
+  "https://github.com/HyTrails",
+  "https://github.com/HyTrails/HyTrail"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is HyTrail?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "HyTrail is a free, open-source Windows app that adds an animated, glowing trail behind your mouse cursor. It also has a draw-on-screen mode for teachers, streamers and presenters."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is HyTrail free?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. HyTrail is free and open source under the MIT license. There is no account, no ads and no paid tier."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which versions of Windows does HyTrail support?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Windows 10 (version 1809 or newer) and Windows 11, 64-bit. The installer includes the .NET runtime, so you do not need to install anything else."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does HyTrail work on Mac or Linux?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. HyTrail is a Windows app. The demo on this page runs in any modern browser, but it only imitates the app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the browser demo the real HyTrail?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The demo is a simplified copy that runs in your browser on a pretend desktop. It uses the same trail maths and the same presets, but the real app draws over your actual Windows desktop and runs from the system tray."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I draw on screen with HyTrail?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hold the draw shortcut (Ctrl+Alt by default), then hold the right mouse button and move the mouse. Your drawing stays while you hold the shortcut. Press C to clear it, or release the shortcut and it fades out."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will the trail and my drawings show when I share my screen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "When you share your entire screen or use display capture, they normally do. When you share a single window, they do not, because the overlay is a separate window."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does HyTrail work in full-screen games?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Exclusive-fullscreen games hide overlays of any kind, including HyTrail. Games in windowed or borderless mode will usually show it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will HyTrail slow down my PC?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "HyTrail is built to be lightweight. It redraws only the small area around the trail and does almost nothing when there is nothing to draw. If you notice a slowdown, please report it on GitHub."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does Windows show a SmartScreen warning?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The installer is not code-signed yet, so Windows warns about it. Choose More info, then Run anyway. You can also read the source code and build HyTrail yourself."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I turn the trail on or off?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use the switch in the HyTrail window, the tray icon menu, or the global shortcut Ctrl+Alt+Shift+T. Closing the window keeps HyTrail running in the tray."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does HyTrail collect any data?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. HyTrail has no analytics and does not need an internet connection. Your settings are saved in a JSON file in your AppData folder."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is HyTrail related to the game Hytale?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. HyTrail is a cursor-effect utility for Windows and has nothing to do with the game Hytale."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is HyTrail affiliated with Neon Trail?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. HyTrail is an independent project that covers a similar need: a glowing cursor trail for Windows, plus a draw-on-screen mode."
+   }
+  }
+ ]
+}
+</script>
+<style id="hy-ui">
+:root{color-scheme:dark;--paper:#0d0f1a;--paper-2:#131628;--white:#1a1e32;--ink:#eef0fa;--muted:#a7adc8;--rule:#2a2f49;--accent:#6c5cff;--accent-ink:#a9a0ff;--mix:linear-gradient(90deg,#6c5cff,#3db8ff,#2ee6a6,#ffa43d,#ff4fd8,#6c5cff)}
+.top{background:rgba(13,15,26,.82)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--mix)}
+.skip{color:#0d0f1a}
+footer{background:#07080e;color:#c5cadb}
+.btn{border-radius:999px}
+.btn-primary{background:linear-gradient(100deg,#6c5cff,#c04fe8,#ff4f8b);box-shadow:0 8px 26px -10px #c04fe8}
+.btn-primary:hover{background:linear-gradient(100deg,#5a49f0,#a93bd4,#e63b78)}
+.btn-quiet{border-color:#3db8ff}
+h1{background:var(--mix);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 12s linear infinite;padding-bottom:.08em}
+@keyframes flow{to{background-position:200% 0}}
+.sec h2::after,.demo h2::after{content:"";display:block;width:64px;height:4px;margin-top:.45rem;border-radius:4px;background:var(--mix)}
+.specs li,.uses li,.steps li{--c:#3db8ff}
+.specs li:nth-child(4n+2),.uses li:nth-child(3n+2),.steps li:nth-child(even){--c:#ff4fd8}
+.specs li:nth-child(4n+3),.uses li:nth-child(3n){--c:#2ee6a6}
+.specs li:nth-child(4n){--c:#ffa43d}
+.specs h3{border-left:3px solid var(--c);padding-left:.8rem;align-self:start}
+.uses li{border-top:2px solid var(--c);padding-top:.9rem}
+.steps li::before{color:var(--c)}
+.tablewrap,.faq details{background:var(--white)}
+.faq{border:0}
+.faq details{border:1px solid var(--rule);border-radius:12px;margin-bottom:8px;padding:0 1rem}
+.faq details[open]{border-color:var(--accent)}
+
+/* desktop and windows */
+.monitor{border-color:#383d60;box-shadow:0 0 90px -30px #6c5cff}
+.desktop{background:radial-gradient(700px 480px at 85% 10%,#4a2a8a,transparent 65%),radial-gradient(600px 420px at 5% 100%,#0d6b78,transparent 65%),radial-gradient(500px 360px at 70% 100%,#7a2360,transparent 65%),#0e1020}
+.desktop:fullscreen,.desktop.fs{height:100vh;border-radius:0}
+.desktop.fs{position:fixed;inset:0;z-index:200}
+.win,.slide{border-radius:12px;transition:opacity .25s,transform .25s cubic-bezier(.2,.9,.3,1.2)}
+.min{opacity:0;transform:translateY(60px) scale(.85);visibility:hidden}
+.win:not([hidden]),.slide:not([hidden]){animation:open .45s cubic-bezier(.2,.9,.3,1.15) backwards}
+@keyframes open{from{opacity:0;transform:scale(.9) translateY(18px)}}
+.slide{background:#191d2e;color:var(--ink);border:1px solid #2b303c}
+.slide-bar{flex:none;background:#12141f;border-color:#2b303c;color:#c5cadb;height:36px}
+.slide-body .st{color:#fff}.slide-body p{color:#a7adc8}
+.slide-body svg text{fill:#eef0fa}
+.win-title,.slide-bar{cursor:move;touch-action:none}
+.win-title{height:42px}
+.dots{margin-left:auto;display:flex;gap:6px}
+.dots button,.win-title .x{width:24px;height:24px;margin:0;padding:0;border:5px solid transparent;border-radius:50%;background:#e0b97d padding-box;color:#111;font:700 10px/14px var(--font);cursor:pointer;text-align:center}
+.dots button:nth-child(2){background-color:#a3be7c}
+.dots .x,.win-title .x:hover{background:#e47c7c padding-box;color:transparent}
+.dots:hover .x{color:#111}
+.win{background:#13141c}
+.win-head .t{font-size:28px}
+.tabs{border:0;gap:10px;padding-bottom:4px}
+.tab,.chip{border-radius:999px}
+.tab{background:#1b1d29;border:1px solid #2b2e3d;margin:0;padding:8px 16px;color:var(--ink)}
+.tab[aria-selected=true],.chip[aria-pressed=true],.chip[aria-checked=true]{background:linear-gradient(90deg,#6c5cff,#3db8ff);border-color:transparent;color:#fff}
+.chip{padding:7px 15px;font-size:13px}
+#pane-trail{display:flex;flex-direction:column}
+#pane-trail[hidden]{display:none}
+#pane-trail>.preview{order:1;flex:none;margin-top:14px}
+#presets+.sh{margin-top:18px}
+#presets{flex-shrink:0}
+#pane-trail>.sh:first-of-type{display:none}
+.swatches{gap:11px}.sw{width:28px;height:28px}
+.hexrow label{display:flex;align-items:center;gap:6px;background:#1b1d29;border:1px solid #2b2e3d;border-radius:8px;padding:4px 8px;max-width:190px}
+.hexrow label[hidden]{display:none}
+.hexrow i{order:-1;flex:none;width:18px;height:18px;border-radius:50%;margin:0}
+.hexrow input{border:0;background:none;text-align:center}
+
+/* taskbar */
+.taskbar{gap:6px;background:rgba(24,26,40,.82);backdrop-filter:blur(14px)}
+.taskbar button.start{border:0;cursor:pointer;width:30px;height:30px;background:conic-gradient(#3db8ff 25%,#2ee6a6 0 50%,#ffa43d 0 75%,#ff4fd8 0)}
+.task{height:34px;padding:0 10px;border:0;border-bottom:2px solid #6c5cff;border-radius:6px;background:#2a2d42;color:#eef0fa;font:500 12.5px var(--font);cursor:pointer}
+.task.off{background:transparent;border-color:#555a70}
+#startmenu{left:10px;right:auto}
+
+/* reveal and splash */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+.splash{position:fixed;inset:0;z-index:300;display:grid;place-content:center;justify-items:center;gap:14px;background:#0d0f1a;font:650 1.6rem var(--display);animation:bye .5s 1.1s forwards;pointer-events:none}
+.splash img{width:72px;height:72px;border-radius:18px;animation:open .6s}
+.splash i{width:160px;height:4px;border-radius:4px;background:var(--mix);transform-origin:left;animation:load 1.1s ease both}
+@keyframes load{from{transform:scaleX(0)}}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+
+@media (min-width:861px){
+  .win{bottom:auto;height:calc(100% - 72px);resize:both;min-width:320px;min-height:260px;max-width:calc(100% - 20px);max-height:calc(100% - 58px)}
+  .slide{right:auto;bottom:auto;width:calc(100% - 438px);height:calc(100% - 72px);resize:both;min-width:280px;min-height:200px;max-width:calc(100% - 20px);max-height:calc(100% - 58px)}
+  .desktop .max{left:0!important;top:0!important;width:100%!important;height:calc(100% - 44px)!important;max-width:none;max-height:none;border-radius:0;resize:none}
+}
+@media (max-width:1020px) and (min-width:861px){.slide{width:calc(100% - 394px)}}
+@media (max-width:480px){.task{font-size:0;width:30px;padding:0}.task::first-letter{font-size:13px}.clock{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.splash{display:none}.rv{opacity:1;transform:none}}
+.task{display:flex;align-items:center;gap:6px}
+.task img{width:16px;height:16px}
+.dots button{color:transparent}
+.dots:hover button{color:#111}
+@media (max-width:480px){.task::first-letter{font-size:inherit}.task{font-size:12.5px;width:auto;padding:0 8px}.task span{display:none}}
+</style>
+<style id="hy-win11">
+.desktop .toast{bottom:auto;top:14px}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+:root{--rgb:conic-gradient(from var(--a),#ff2d55,#ff9500,#ffe600,#2bff88,#00d9ff,#3d5bff,#c63dff,#ff2d55);--mix:linear-gradient(90deg,#ff2d55,#ff9500,#ffe600,#2bff88,#00d9ff,#3d5bff,#c63dff,#ff2d55)}
+.monitor{border:4px solid transparent;background:linear-gradient(#11131f,#11131f) padding-box,var(--rgb) border-box;animation:spin 6s linear infinite;box-shadow:0 0 70px -18px #7a3dff}
+.sec h2::after,.demo h2::after,.top::after{background:var(--mix);background-size:200% 100%;animation:flow 5s linear infinite}
+h1{animation-duration:5s}
+.btn-primary,.btn-primary:hover{background:var(--mix);background-size:300% 100%;animation:flow 8s linear infinite;color:#fff;text-shadow:0 1px 3px #000a}
+.desktop{background:radial-gradient(closest-side,#00d9ffcc,transparent) 62% 40%/55% 80% no-repeat,radial-gradient(closest-side,#3d5bffdd,transparent) 45% 60%/60% 90% no-repeat,radial-gradient(closest-side,#c63dffaa,transparent) 75% 70%/50% 70% no-repeat,radial-gradient(closest-side,#ff2d7a77,transparent) 30% 30%/40% 60% no-repeat,#071233}
+.win,.slide{border-radius:8px;border:1px solid #ffffff26;box-shadow:0 24px 60px -12px #000c}
+.slide-bar{padding-right:0;background:#202020}
+.slide-bar .dots{gap:0;align-self:stretch}
+.slide-bar .dots button,.slide-bar .dots button.x{width:44px;height:auto;border:0;border-radius:0;background:transparent;color:#fff;font:400 13px var(--font)}
+.slide-bar .dots button:hover{background:#ffffff1f}
+.slide-bar .dots button.x:hover{background:#c42b1c}
+.taskbar{height:48px;background:#202127e6;padding:0 8px;gap:4px}
+.taskbar .start{margin-left:auto}
+.task{height:40px;border-radius:5px;background:#ffffff14}
+.task:hover,.start:hover{filter:brightness(1.3)}
+.search{height:32px;padding:0 16px;border-radius:16px;border:1px solid #ffffff1f;background:#ffffff14;color:#cfd2dc;font:13px var(--font);cursor:pointer}
+.sys{border:0;background:none;color:#fff;font:13px var(--font);padding:6px 8px;border-radius:5px;cursor:pointer}
+.sys:hover{background:#ffffff1a}
+.clock{color:#fff;text-align:right;line-height:1.25;white-space:pre}
+#startmenu{left:50%;bottom:58px;transform:translateX(-50%);width:min(480px,calc(100% - 20px));padding:20px;border-radius:10px;background:#262831f5;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;animation:up .25s ease-out}
+#startmenu input{grid-column:1/-1;padding:9px 16px;border-radius:18px;border:1px solid #ffffff26;background:#1b1c23;color:#fff;font:13px var(--font)}
+#startmenu p{grid-column:1/-1;margin:8px 0 0;font-weight:600}
+#startmenu button{flex-direction:column;justify-content:center;gap:4px;font-size:12px;white-space:normal;text-align:center}
+#startmenu i,.icons i{font:normal 28px/1.2 var(--font)}
+@keyframes up{from{opacity:0;margin-bottom:-30px}}
+.icons{position:absolute;left:6px;top:10px;display:grid;gap:8px;z-index:1}
+.icons button{width:82px;border:1px solid transparent;border-radius:4px;background:none;color:#fff;font:12px var(--font);text-shadow:0 1px 3px #000;padding:6px 2px;display:grid;justify-items:center;cursor:pointer}
+.icons button:hover,.icons button:focus{background:#ffffff1f;border-color:#ffffff33}
+.flyout{position:absolute;z-index:40;min-width:200px;bottom:auto;right:auto;animation:up .2s}
+@media(min-width:861px){.win{left:100px}.slide{left:508px;width:calc(100% - 522px)}.desktop .max{height:calc(100% - 48px)!important}}
+@media(max-width:1020px) and (min-width:861px){.slide{left:464px;width:calc(100% - 478px)}}
+@media(max-width:860px){.icons,.search,.sys{display:none}}
+</style>
+<style id="hy-flat">
+:root{--paper:#15161d;--paper-2:#1b1d26;--white:#21232e;--rule:#2e3140;--accent:#8b9cf7;--accent-ink:#a9b6fa;--d-accent:#8b9cf7;--d-accent2:#8b9cf7;--mix:linear-gradient(#8b9cf7,#8b9cf7)}
+.top{background:#15161df0}
+.top::after,.sec h2::after,.demo h2::after{animation:none;background:#8b9cf7}
+.top::after{height:1px;background:#2e3140}
+h1{animation:none;background:none;color:#eef0fa;-webkit-text-fill-color:#eef0fa}
+.btn-primary,.btn-primary:hover{animation:none;background:#8b9cf7;color:#12131a;text-shadow:none;box-shadow:none}
+.btn-primary:hover{background:#a3b1fa}
+.btn-quiet{border-color:#454a60}
+.monitor{animation:none;border:1px solid #2e3140;background:#1b1d26;box-shadow:0 30px 60px -35px #000}
+.desktop{background:#232a45}
+.tab[aria-selected=true],.chip[aria-pressed=true],.chip[aria-checked=true]{background:#8b9cf7;color:#12131a}
+.switch input:checked+span{background:#8b9cf7}
+input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(#8b9cf7,#8b9cf7) 0/var(--p) 100% no-repeat,#2e3140}
+input[type=range]::-moz-range-progress{background:#8b9cf7}
+.taskbar .start,.taskbar button.start{background:conic-gradient(#8b9cf7 25%,#8fc9a8 0 50%,#e6c384 0 75%,#e88f8f 0)}
+.task{border-bottom-color:#8b9cf7}
+.splash i{background:#8b9cf7}
+.faq details[open]{border-color:#8b9cf7}
+.specs li,.uses li,.steps li{--c:#8b9cf7}
+.specs li:nth-child(4n+2),.uses li:nth-child(3n+2),.steps li:nth-child(even){--c:#8fc9a8}
+.specs li:nth-child(4n+3),.uses li:nth-child(3n){--c:#e6c384}
+.specs li:nth-child(4n){--c:#e88f8f}
+</style>
+<style id="hy-tb">
+.taskbar button svg{pointer-events:none}
+.win>.preview{flex:none;margin:0 18px 12px}
+.win:has(#pane-trail[hidden])>.preview{display:none}
+.icons img,#startmenu img{width:32px;height:32px;border-radius:7px}
+.taskbar{background:#1f2028f2;border-top-color:#ffffff14;gap:4px;padding:0 0 0 8px}
+.taskbar .start,.taskbar button.start{width:40px;height:40px;border-radius:5px;background:none;display:grid;place-items:center}
+.taskbar .task,.taskbar .penbtn{position:relative;width:40px;height:40px;margin:0;padding:0;border:0;border-radius:5px;background:none;color:#fff;display:grid;place-items:center;font-size:20px}
+.taskbar .task img{width:24px;height:24px}
+.task span{display:none}
+.task::after{content:"";position:absolute;left:12px;right:12px;bottom:1px;height:3px;border-radius:3px;background:#60cdff}
+.task.off::after{left:17px;right:17px;background:#8a8d98}
+.taskbar button:hover{background:#ffffff14}
+.taskbar .penbtn[aria-pressed=true]{background:#ffffff26}
+.taskbar .search{display:flex;align-items:center;gap:8px;width:150px;height:32px;padding:0 12px;border-radius:16px}
+.tray{gap:0;height:100%}
+.tray .sys{display:flex;gap:8px;align-items:center;height:40px}
+.tray svg,.penbtn svg,.search svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.clock{font-size:11.5px;padding:0 8px}
+.desk{width:8px;height:100%;border:0;border-left:1px solid #ffffff33;background:none;padding:0;cursor:pointer}
+@media(max-width:860px){.taskbar .search,.tray .sys,.desk{display:none}}
+@media(max-width:480px){.taskbar .task,.taskbar .penbtn,.taskbar button.start{width:32px}.tray-btn{width:28px}}
+</style>
+<style id="hy-rz">
+.win,.slide{border-radius:12px}
+.desktop .win,.desktop .slide{resize:none}
+.desktop .max{border-radius:0}
+.rz{position:absolute;z-index:10;touch-action:none}
+.rz.n,.rz.s{left:12px;right:12px;height:6px;cursor:ns-resize}
+.rz.e,.rz.w{top:12px;bottom:12px;width:6px;cursor:ew-resize}
+.rz.n{top:0}.rz.s{bottom:0}.rz.e{right:0}.rz.w{left:0}
+.rz.nw,.rz.ne,.rz.sw,.rz.se{width:12px;height:12px}
+.rz.nw{top:0;left:0;cursor:nwse-resize}.rz.se{bottom:0;right:0;cursor:nwse-resize}
+.rz.ne{top:0;right:0;cursor:nesw-resize}.rz.sw{bottom:0;left:0;cursor:nesw-resize}
+.max>.rz{display:none}
+@media(max-width:860px){.rz{display:none}}
+@media(min-width:861px){.desktop .win:not(.max),.desktop .slide:not(.max){max-width:100%;max-height:calc(100% - 48px)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="HyTrail home"><img src="data:image/png;base64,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" width="28" height="28" alt="HyTrail logo">HyTrail</a>
+    <nav aria-label="Main">
+      <a href="#demo">Try it</a>
+      <a href="#features">Features</a>
+      <a href="#draw-on-screen">Draw on screen</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://github.com/HyTrails/HyTrail/releases">Download</a>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <h1 id="page-title">HyTrail: Animated Mouse Cursor Trail Effect for Windows</h1>
+    <div class="hero-row">
+      <p class="lead">HyTrail adds a glowing, animated trail behind your mouse cursor on every monitor. Pick a preset or tune the colors yourself, then hold a shortcut to draw on screen while you teach, present or record. It is free, open source and lives in the Windows tray.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/HyTrails/HyTrail/releases">Download for Windows</a>
+        <a class="btn btn-quiet" href="#demo">Try it in your browser</a>
+      </div>
+      <p class="cta-note">Free and open source (MIT). Works on Windows 10 (1809 or newer) and Windows 11, 64-bit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="demo" id="demo" aria-labelledby="demo-title">
+  <div class="wrap">
+    <div class="demo-head">
+      <h2 id="demo-title">Try HyTrail in your browser</h2>
+      <p>This is a working copy of the HyTrail window on a pretend Windows desktop. Change a setting and the trail updates straight away, like it does on your PC.</p>
+    </div>
+
+    <div class="monitor">
+      <div class="desktop" id="desktop" role="group" aria-label="Simulated Windows desktop running HyTrail. Move the mouse across it to see the cursor trail.">
+
+        <div class="slide" aria-hidden="true">
+          <div class="slide-bar">Optics lesson</div>
+          <div class="slide-body">
+            <div>
+              <div class="st">How a lens bends light</div>
+              <p>Parallel rays enter the lens and meet at one point, the focus.</p>
+            </div>
+            <svg viewBox="0 0 400 240" role="img" aria-label="Diagram of parallel light rays passing through a lens and meeting at a focal point">
+              <line x1="10" y1="120" x2="390" y2="120" stroke="#B9BED2" stroke-width="1.5" stroke-dasharray="5 5"/>
+              <path d="M150 30 C185 80 185 160 150 210 C115 160 115 80 150 30Z" fill="#CFE0FF" stroke="#4A6BD8" stroke-width="2.5"/>
+              <g fill="none" stroke="#E0A21B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 62 H138 L330 120"/><path d="M10 120 H330"/><path d="M10 178 H138 L330 120"/>
+              </g>
+              <circle cx="330" cy="120" r="6" fill="#E0451B"/>
+              <text x="318" y="152" font-size="16" fill="#1b1f33" font-family="Segoe UI,system-ui,sans-serif">Focus</text>
+              <text x="132" y="236" font-size="16" fill="#1b1f33" font-family="Segoe UI,system-ui,sans-serif">Lens</text>
+            </svg>
+          </div>
+        </div>
+
+        <section class="win" id="win" aria-label="HyTrail settings window (demo)">
+          <div class="win-title"><img src="data:image/png;base64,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" width="16" height="16" alt=""><span>HyTrail</span><button class="x" id="winclose" type="button" aria-label="Close window (HyTrail keeps running in the tray)">&#x2715;</button></div>
+          <div class="win-head">
+            <div><div class="t">HyTrail</div><div class="s" id="status" role="status">Trail is on</div></div>
+            <div class="grow"></div>
+            <label class="switch" title="Turn the trail on or off"><input type="checkbox" id="master" role="switch" checked aria-label="Trail on or off"><span></span></label>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Settings">
+            <button class="tab" role="tab" type="button" data-p="trail" aria-selected="true">Trail</button>
+            <button class="tab" role="tab" type="button" data-p="draw" aria-selected="false">Draw on screen</button>
+          </div>
+          <div class="win-body">
+            <div class="pane" id="pane-trail" role="tabpanel">
+              <div class="preview"><canvas id="pv" aria-label="Animated preview of the trail with your current settings" role="img"></canvas><span class="pn" id="pvname">Prism</span></div>
+              <div class="sh">Presets</div>
+              <div class="chips" id="presets"></div>
+              <div class="sh">Color</div>
+              <div class="swatches" id="swatches"></div>
+              <div class="chips" id="modes" role="group" aria-label="Color mode"></div>
+              <div class="hexrow" id="hexrow"></div>
+              <div class="grid" id="speedrow" style="margin-top:12px"></div>
+              <div class="grid" id="g-main" style="margin-top:14px"></div>
+              <div class="sh">Motion &amp; effects</div>
+              <div class="grid" id="g-motion"></div>
+              <div id="sw-effects" style="margin-top:10px"></div>
+              <div class="sh">General</div>
+              <div id="sw-general"></div>
+              <div class="grid sw2" style="margin-top:8px"><span class="l">Toggle shortcut</span><span><span class="kbd">Ctrl</span> <span class="kbd">Alt</span> <span class="kbd">Shift</span> <span class="kbd">T</span></span></div>
+            </div>
+            <div class="pane" id="pane-draw" role="tabpanel" hidden>
+              <p class="card-title">Draw on screen</p>
+              <p class="help">Great for teaching, calls and recordings. Hold the shortcut below, then hold the right mouse button and move to draw. Your drawing stays while you hold the shortcut, then fades away.</p>
+              <div id="sw-draw"></div>
+              <div class="sh">Hold these keys</div>
+              <div class="chips" id="drawmods" role="group" aria-label="Keys to hold"></div>
+              <p class="help" id="drawtext" style="margin-top:8px"></p>
+              <div class="grid" id="g-draw"></div>
+              <div id="sw-draw2" style="margin-top:10px"></div>
+              <div class="grid sw2" style="margin-top:8px"><label class="l" for="clearkey">Clear screen key (while holding the shortcut)</label><input id="clearkey" type="text" maxlength="2" style="width:42px;text-align:center;background:#1A1D25;border:1px solid #2B303C;border-radius:8px;color:#E9EBF1;padding:5px;font:13px var(--mono)"></div>
+              <div class="warn">Good to know: the drawing shows when you share your entire screen, but not when you share a single window. Full-screen games can hide it.</div>
+            </div>
+          </div>
+          <div class="win-foot"><span>Closing this window keeps HyTrail running in the tray.</span><button class="chip" id="quit" type="button">Quit</button></div>
+        </section>
+
+        <canvas id="overlay" aria-hidden="true"></canvas>
+        <div class="fakecursor" id="fakecursor" aria-hidden="true"><svg width="20" height="26" viewBox="0 0 20 26"><path d="M1 1v18l5-4.5 3.4 7.5 3.2-1.5L9.2 13H16z" fill="#fff" stroke="#000" stroke-width="1.2"/></svg></div>
+        <div class="armed-chip" id="armed" role="status"></div>
+        <div class="toast" id="toast" role="status"></div>
+
+        <div class="taskbar">
+          <span class="start" aria-hidden="true"></span>
+          <button class="chip penbtn" id="penbtn" type="button" aria-pressed="false" title="For touch screens or when you can't hold keys: drag on the desktop to draw">Pen</button>
+          <div class="tray">
+            <button class="tray-btn" id="traybtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="HyTrail tray icon: open menu"><img src="data:image/png;base64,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" width="18" height="18" alt=""></button>
+            <span class="clock" id="clock"></span>
+            <div class="menu" id="traymenu" role="menu" hidden></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <ul class="demo-hint">
+      <li><strong>Move your mouse</strong>Sweep it across the desktop. The trail follows and fades out, as it does on Windows.</li>
+      <li><strong>Change the look</strong>Pick a preset, drag a slider or open the Draw on screen tab. Every control in the window works.</li>
+      <li><strong>Draw on screen</strong>Hold <span class="key">Ctrl</span> + <span class="key">Alt</span>, then hold the right mouse button and drag. Press <span class="key">C</span> to clear. Let go of the keys and the drawing fades. No keyboard? Switch on Pen in the taskbar.</li>
+    </ul>
+    <noscript><p>The interactive demo needs JavaScript. HyTrail itself is a Windows app and does not need a browser.</p></noscript>
+  </div>
+</section>
+
+<section class="sec" id="what-is-hytrail" aria-labelledby="what-title">
+  <div class="wrap two">
+    <div>
+      <h2 id="what-title">What is HyTrail?</h2>
+      <p class="sub">HyTrail is a free cursor trail app for Windows 10 and 11.</p>
+    </div>
+    <div>
+      <p>It draws a glowing trail that fades out behind your mouse pointer, on top of every window and every monitor, so people watching your screen can follow where you are pointing. A built-in draw-on-screen mode lets you circle, underline and sketch while you talk.</p>
+      <p>HyTrail runs quietly in the system tray, never blocks a click, and remembers your settings. The source code is on GitHub under the MIT license.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">Features of HyTrail</h2>
+    <p class="sub">Everything here is in the app today. The browser demo above runs all of it except the Windows-only parts: the tray, start with Windows and the installer.</p>
+    <ul class="specs">
+      <li><h3>Glowing mouse cursor trail</h3><p>A soft glow, a bright colored core and a white-hot center follow the pointer and fade out behind it. The trail shows over every window on every monitor and never blocks a click.</p></li>
+      <li><h3>Width, length and glow</h3><p>Set the core width from 1 to 30 px, how far the trail reaches from 5 to 100, and the glow from 0 to 30 px. The preview updates as you drag.</p></li>
+      <li><h3>Linger, taper, follow and opacity</h3><p>Linger sets how long the trail stays visible, up to 3 seconds. Taper thins the tail. Follow sets how tightly the trail tracks the pointer, and opacity fades the whole effect.</p></li>
+      <li><h3>Solid, gradient and rainbow colors</h3><p>Use one color, a three-color gradient that runs from head to tail, or an animated rainbow with its own speed. Pick from nine swatches or type any hex color.</p></li>
+      <li><h3>Eight color presets</h3><p>Prism, Ember, Aurora, Ocean, Sakura, Mono, Matrix and Sunset set colors and motion in one click. Change anything afterwards to make your own look.</p></li>
+      <li><h3>Sparks</h3><p>Switch on sparks and small glowing particles break off the trail as you move.</p></li>
+      <li><h3>High contrast</h3><p>Adds a dark outline under the trail so it stays visible over white pages, slides and bright video.</p></li>
+      <li><h3>Live preview</h3><p>The settings window shows an animated sample drawn by the same renderer as the real overlay, so the preview matches what you get on screen.</p></li>
+      <li><h3>Draw on screen</h3><p>Hold a shortcut, then hold the right mouse button to draw glowing lines over any app. See how it works below.</p></li>
+      <li><h3>Tray icon and global shortcut</h3><p>Turn the trail on or off from the tray icon, from the switch in the window, or with <span class="key">Ctrl</span> + <span class="key">Alt</span> + <span class="key">Shift</span> + <span class="key">T</span>. Closing the window keeps HyTrail running in the tray.</p></li>
+      <li><h3>Start with Windows</h3><p>Optionally launch HyTrail when you sign in. Only one copy runs at a time, and your settings are saved automatically.</p></li>
+      <li><h3>Standalone installer</h3><p>One installer and nothing else to download. The .NET runtime is bundled, so it works on a clean Windows PC.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="draw-on-screen" aria-labelledby="draw-title">
+  <div class="wrap two">
+    <div>
+      <h2 id="draw-title">Draw on your screen with HyTrail</h2>
+      <p class="sub">Draw mode turns HyTrail into a screen pen for teachers, tutors, streamers and anyone sharing a screen.</p>
+      <div class="note"><p>Right-click is only blocked while the shortcut is held. The rest of the time it works as usual.</p></div>
+      <div class="note"><p>Drawings show when you share your entire screen, but not when you share a single window, because the overlay is its own window.</p></div>
+    </div>
+    <ol class="steps">
+      <li><p>Hold the draw shortcut. The default is <span class="key">Ctrl</span> + <span class="key">Alt</span>. Moving the mouse on its own draws nothing.</p></li>
+      <li><p>Hold the right mouse button and move. Each press starts a new stroke.</p></li>
+      <li><p>Keep holding the shortcut. Your drawing stays on screen.</p></li>
+      <li><p>Press <span class="key">C</span> to clear the screen without letting go.</p></li>
+      <li><p>Release the shortcut. The drawing fades out, or disappears at once if you turn fade off.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec tint" id="use-cases" aria-labelledby="uses-title">
+  <div class="wrap">
+    <h2 id="uses-title">Who uses a cursor trail</h2>
+    <ul class="uses">
+      <li><h3>Teachers and tutors</h3><p>Students in a classroom or on a video call can follow the pointer and see circled words and underlined formulas.</p></li>
+      <li><h3>YouTubers and streamers</h3><p>A visible trail makes tutorials easier to follow in a screen recording, and draw mode adds quick annotations.</p></li>
+      <li><h3>Presenters</h3><p>Point at a chart or a line of code without a laser pointer.</p></li>
+      <li><h3>Support and training teams</h3><p>Show a customer exactly where to click on a shared screen.</p></li>
+      <li><h3>Anyone who loses the pointer</h3><p>A bright trail helps you find the cursor on a large or multi-monitor desk. HyTrail is a visual aid, not an accessibility product, so check that it suits your needs.</p></li>
+      <li><h3>Desktop customizers</h3><p>Add a cursor effect to your own desktop, screenshots and videos.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="compare" aria-labelledby="compare-title">
+  <div class="wrap">
+    <h2 id="compare-title">HyTrail vs the Windows pointer trails setting</h2>
+    <p class="sub">Windows has a built-in option called Display pointer trails (Mouse Properties, Pointer Options). HyTrail goes further.</p>
+    <div class="tablewrap">
+      <table>
+        <caption class="sr" style="position:absolute;left:-9999px">Comparison of Windows pointer trails and HyTrail</caption>
+        <thead><tr><th scope="col"></th><th scope="col">Windows pointer trails</th><th scope="col">HyTrail</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Look</th><td>Copies of the pointer image</td><td>A smooth glowing trail that fades out</td></tr>
+          <tr><th scope="row">Colors</th><td>The pointer's own colors</td><td>Solid, gradient or rainbow, plus eight presets</td></tr>
+          <tr><th scope="row">Settings</th><td>Trail length</td><td>Width, length, glow, linger, taper, follow, opacity, sparks and high contrast</td></tr>
+          <tr><th scope="row">Draw on screen</th><td>No</td><td>Yes, with a shortcut and the right mouse button</td></tr>
+          <tr><th scope="row">Quick on and off</th><td>Open Mouse Properties</td><td>Tray icon, window switch or global shortcut</td></tr>
+          <tr><th scope="row">Price</th><td>Included with Windows</td><td>Free and open source</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="download" aria-labelledby="download-title">
+  <div class="wrap two">
+    <div>
+      <h2 id="download-title">Download HyTrail for Windows</h2>
+      <p class="sub">Free. No account, no ads.</p>
+      <p><a class="btn btn-primary" href="https://github.com/HyTrails/HyTrail/releases">Get the installer from GitHub Releases</a></p>
+      <dl class="facts">
+        <dt>Works on</dt><dd>Windows 10 (version 1809 or newer) and Windows 11</dd>
+        <dt>Architecture</dt><dd>64-bit (x64)</dd>
+        <dt>Extra software</dt><dd>None. The .NET runtime is included.</dd>
+        <dt>Price</dt><dd>Free</dd>
+        <dt>License</dt><dd>MIT</dd>
+      </dl>
+    </div>
+    <div>
+      <ol class="steps" style="margin-top:0">
+        <li><p>Download the latest HyTrail setup file from the Releases page on GitHub.</p></li>
+        <li><p>Run it. Windows may show a SmartScreen warning because the installer is not code-signed yet. Choose More info, then Run anyway.</p></li>
+        <li><p>Choose whether to add a desktop shortcut and start HyTrail with Windows, then finish the setup.</p></li>
+        <li><p>Find the HyTrail icon in the system tray and click it to open the settings window.</p></li>
+      </ol>
+      <h3 style="margin-top:1.6rem">Good to know</h3>
+      <p>Exclusive-fullscreen games hide overlays of any kind. Sharing a single window hides the trail, so share your whole screen. To draw over apps that run as administrator, start HyTrail as administrator too.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="open-source" aria-labelledby="oss-title">
+  <div class="wrap two">
+    <div><h2 id="oss-title">Free, private and open source</h2></div>
+    <div>
+      <p>HyTrail is released under the MIT license. The full source code is on <a href="https://github.com/HyTrails/HyTrail">GitHub</a>, so you can read it, build it yourself or contribute. The <a href="https://github.com/HyTrails/HyTrail/blob/main/BUILD.md">build guide</a> walks through it.</p>
+      <p>HyTrail has no account, no ads and no analytics, and it does not need an internet connection. Your settings are stored in a small JSON file in your AppData folder.</p>
+      <h3 style="margin-top:1.6rem">What is coming next</h3>
+      <p>Mouse gestures are next. Click ripples, per-app rules and automatic updates are on the list for later.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What is HyTrail?</summary>
+        <div class="a"><p>HyTrail is a free, open-source Windows app that adds an animated, glowing trail behind your mouse cursor. It also has a draw-on-screen mode for teachers, streamers and presenters.</p></div>
+      </details>
+      <details>
+        <summary>Is HyTrail free?</summary>
+        <div class="a"><p>Yes. HyTrail is free and open source under the MIT license. There is no account, no ads and no paid tier.</p></div>
+      </details>
+      <details>
+        <summary>Which versions of Windows does HyTrail support?</summary>
+        <div class="a"><p>Windows 10 (version 1809 or newer) and Windows 11, 64-bit. The installer includes the .NET runtime, so you do not need to install anything else.</p></div>
+      </details>
+      <details>
+        <summary>Does HyTrail work on Mac or Linux?</summary>
+        <div class="a"><p>No. HyTrail is a Windows app. The demo on this page runs in any modern browser, but it only imitates the app.</p></div>
+      </details>
+      <details>
+        <summary>Is the browser demo the real HyTrail?</summary>
+        <div class="a"><p>No. The demo is a simplified copy that runs in your browser on a pretend desktop. It uses the same trail maths and the same presets, but the real app draws over your actual Windows desktop and runs from the system tray.</p></div>
+      </details>
+      <details>
+        <summary>How do I draw on screen with HyTrail?</summary>
+        <div class="a"><p>Hold the draw shortcut (Ctrl+Alt by default), then hold the right mouse button and move the mouse. Your drawing stays while you hold the shortcut. Press C to clear it, or release the shortcut and it fades out.</p></div>
+      </details>
+      <details>
+        <summary>Will the trail and my drawings show when I share my screen?</summary>
+        <div class="a"><p>When you share your entire screen or use display capture, they normally do. When you share a single window, they do not, because the overlay is a separate window.</p></div>
+      </details>
+      <details>
+        <summary>Does HyTrail work in full-screen games?</summary>
+        <div class="a"><p>Exclusive-fullscreen games hide overlays of any kind, including HyTrail. Games in windowed or borderless mode will usually show it.</p></div>
+      </details>
+      <details>
+        <summary>Will HyTrail slow down my PC?</summary>
+        <div class="a"><p>HyTrail is built to be lightweight. It redraws only the small area around the trail and does almost nothing when there is nothing to draw. If you notice a slowdown, please report it on GitHub.</p></div>
+      </details>
+      <details>
+        <summary>Why does Windows show a SmartScreen warning?</summary>
+        <div class="a"><p>The installer is not code-signed yet, so Windows warns about it. Choose More info, then Run anyway. You can also read the source code and build HyTrail yourself.</p></div>
+      </details>
+      <details>
+        <summary>How do I turn the trail on or off?</summary>
+        <div class="a"><p>Use the switch in the HyTrail window, the tray icon menu, or the global shortcut Ctrl+Alt+Shift+T. Closing the window keeps HyTrail running in the tray.</p></div>
+      </details>
+      <details>
+        <summary>Does HyTrail collect any data?</summary>
+        <div class="a"><p>No. HyTrail has no analytics and does not need an internet connection. Your settings are saved in a JSON file in your AppData folder.</p></div>
+      </details>
+      <details>
+        <summary>Is HyTrail related to the game Hytale?</summary>
+        <div class="a"><p>No. HyTrail is a cursor-effect utility for Windows and has nothing to do with the game Hytale.</p></div>
+      </details>
+      <details>
+        <summary>Is HyTrail affiliated with Neon Trail?</summary>
+        <div class="a"><p>No. HyTrail is an independent project that covers a similar need: a glowing cursor trail for Windows, plus a draw-on-screen mode.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <a class="brand" href="#top"><img src="data:image/png;base64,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" width="28" height="28" alt="">HyTrail</a>
+      <nav class="links" aria-label="Footer">
+        <a href="https://github.com/HyTrails/HyTrail">GitHub</a>
+        <a href="https://github.com/HyTrails/HyTrail/releases">Releases</a>
+        <a href="https://github.com/HyTrails/HyTrail/issues">Report an issue</a>
+        <a href="https://github.com/HyTrails/HyTrail/blob/main/LICENSE">MIT license</a>
+        <a href="https://github.com/HyTrails/HyTrail/blob/main/BUILD.md">Build guide</a>
+      </nav>
+    </div>
+    <p>HyTrail (also written HyTrails or Hy Trail) is an independent open-source cursor trail and draw-on-screen app for Windows. It is not affiliated with Neon Trail, Microsoft or the game Hytale. Windows is a trademark of Microsoft.</p>
+    <p>Released under the MIT license.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+
+  /* ---------- colour helpers (same maths as HyTrail.Core Palette/Rgb) ---------- */
+  function parseHex(h) {
+    h = String(h).trim().replace('#', '');
+    if (h.length === 3) h = h.split('').map(function (x) { return x + x; }).join('');
+    if (!/^[0-9a-f]{6}$/i.test(h)) return null;
+    return { r: parseInt(h.slice(0, 2), 16), g: parseInt(h.slice(2, 4), 16), b: parseInt(h.slice(4, 6), 16) };
+  }
+  function toHex(c) { return '#' + [c.r, c.g, c.b].map(function (v) { return Math.round(v).toString(16).padStart(2, '0'); }).join('').toUpperCase(); }
+  function lerpC(a, b, t) { return { r: a.r + (b.r - a.r) * t, g: a.g + (b.g - a.g) * t, b: a.b + (b.b - a.b) * t }; }
+  var WHITE = { r: 255, g: 255, b: 255 }, BLACK = { r: 0, g: 0, b: 0 };
+  function mixWhite(c, m) { return m <= 0 ? c : lerpC(c, WHITE, m); }
+  function hsv(h, s, v) {
+    h = ((h % 1) + 1) % 1;
+    var i = Math.floor(h * 6), f = h * 6 - i, p = v * (1 - s), q = v * (1 - f * s), t = v * (1 - (1 - f) * s), r, g, b;
+    switch (i % 6) { case 0: r = v; g = t; b = p; break; case 1: r = q; g = v; b = p; break; case 2: r = p; g = v; b = t; break;
+      case 3: r = p; g = q; b = v; break; case 4: r = t; g = p; b = v; break; default: r = v; g = p; b = q; }
+    return { r: r * 255, g: g * 255, b: b * 255 };
+  }
+  function rgba(c, a) { return 'rgba(' + Math.round(c.r) + ',' + Math.round(c.g) + ',' + Math.round(c.b) + ',' + a.toFixed(3) + ')'; }
+  function colorAt(S, u, time) {
+    u = clamp(u, 0, 1);
+    if (S.mode === 'solid') return S.c1;
+    if (S.mode === 'gradient') return u < 0.5 ? lerpC(S.c1, S.c2, u * 2) : lerpC(S.c2, S.c3, (u - 0.5) * 2);
+    return hsv(time * S.speed + u * 0.35, 0.85, 1);
+  }
+  function strokeColor(S, dist, time) {
+    if (S.mode === 'solid') return S.c1;
+    if (S.mode === 'gradient') return colorAt(S, Math.abs((dist / 500) % 2 - 1), time);
+    return hsv(dist / 800 + time * S.speed * 0.2, 0.85, 1);
+  }
+
+  /* ---------- settings (defaults and presets copied from HyTrail.Core) ---------- */
+  var P = function (name, mode, a, b, c, o) {
+    return Object.assign({ name: name, mode: mode, c1: a, c2: b, c3: c, width: 5, length: 43, glow: 7, linger: 0.10, taper: 0.70, follow: 0.65, sparks: false }, o || {});
+  };
+  var PRESETS = [
+    P('Prism', 'rainbow', '#5B4BFF', '#3DB8FF', '#FF4FD8'),
+    P('Ember', 'gradient', '#FFD23D', '#FF7A1A', '#E0201B', { sparks: true }),
+    P('Aurora', 'gradient', '#7CFF8A', '#2EE6D6', '#6B5BFF', { glow: 10 }),
+    P('Ocean', 'gradient', '#7FE9FF', '#2D8CFF', '#1B2AA8'),
+    P('Sakura', 'gradient', '#FFD1E8', '#FF7EB6', '#C44DFF', { sparks: true }),
+    P('Mono', 'solid', '#FFFFFF', '#FFFFFF', '#FFFFFF', { glow: 4, taper: 0.85 }),
+    P('Matrix', 'gradient', '#C8FFC8', '#1BFF4A', '#007A1F', { width: 4, length: 60 }),
+    P('Sunset', 'gradient', '#FFE066', '#FF6B6B', '#8E3DFF', { glow: 9 })
+  ];
+  var SWATCHES = ['#FF4FD8', '#7CFF4F', '#3DB8FF', '#FF4F8B', '#3D7BFF', '#2EE6A6', '#FFA43D', '#A66BFF', '#5B4BFF'];
+
+  var S = {
+    preset: 'Prism', mode: 'rainbow', c1: parseHex('#5B4BFF'), c2: parseHex('#3DB8FF'), c3: parseHex('#FF4FD8'), speed: 0.25,
+    width: 5, length: 43, glow: 7, linger: 0.10, taper: 0.70, follow: 0.65, opacity: 1, sparks: false, contrast: false, startup: false,
+    enabled: true, drawEnabled: true, mCtrl: true, mAlt: true, mShift: false, mWin: false,
+    penWidth: 5, fade: true, hideTrail: true, clearKey: 'C'
+  };
+  var running = true;
+  var ui = {};
+
+  /* ---------- trail engine (port of TrailEngine.cs) ---------- */
+  function Engine() { this.pts = []; this.sparks = []; this.has = false; this.hx = 0; this.hy = 0; this.lx = 0; this.ly = 0; this.last = 0; this.now = 0; this.carry = 0; }
+  Engine.prototype.reset = function () { this.pts.length = 0; this.sparks.length = 0; this.has = false; this.carry = 0; };
+  Engine.prototype.snap = function (x, y) { this.reset(); this.hx = this.lx = x; this.hy = this.ly = y; this.has = true; };
+  Engine.prototype.update = function (now, cx, cy, s, emit) {
+    var dt = this.has ? clamp(now - this.last, 0.001, 0.1) : 0.016;
+    this.last = now; this.now = now;
+    if (!this.has) { this.hx = this.lx = cx; this.hy = this.ly = cy; this.has = true; }
+    if (Math.hypot(cx - this.hx, cy - this.hy) > 2500) { this.hx = this.lx = cx; this.hy = this.ly = cy; this.pts.length = 0; }
+    else if (emit) {
+      var rate = 6 + 114 * s.follow * s.follow, k = 1 - Math.exp(-dt * rate);
+      this.hx += (cx - this.hx) * k; this.hy += (cy - this.hy) * k;
+      var d = Math.hypot(this.hx - this.lx, this.hy - this.ly);
+      if (d >= 0.75) {
+        if (!this.pts.length) this.pts.push({ x: this.lx, y: this.ly, t: now });
+        this.pts.push({ x: this.hx, y: this.hy, t: now });
+        this.lx = this.hx; this.ly = this.hy;
+        if (s.sparks) this.spawn(d);
+      }
+    } else { this.hx = this.lx = cx; this.hy = this.ly = cy; }
+    this.trim(now, s);
+    this.stepSparks(dt);
+  };
+  Engine.prototype.trim = function (now, s) {
+    var pts = this.pts, maxAge = 0.1 + s.linger, cut = 0;
+    while (cut < pts.length && now - pts[cut].t > maxAge) cut++;
+    if (cut) pts.splice(0, cut);
+    var maxLen = s.length * 8, acc = 0;
+    for (var i = pts.length - 1; i > 0; i--) {
+      acc += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+      if (acc > maxLen) { pts.splice(0, i); break; }
+    }
+    if (pts.length === 1) pts.length = 0;
+  };
+  Engine.prototype.spawn = function (d) {
+    this.carry += d / 9;
+    while (this.carry >= 1) {
+      this.carry -= 1;
+      if (this.sparks.length >= 120) { this.carry = 0; break; }
+      this.sparks.push({ x: this.lx + (Math.random() - 0.5) * 4, y: this.ly + (Math.random() - 0.5) * 4,
+        vx: (Math.random() - 0.5) * 140, vy: (Math.random() - 0.5) * 140 - 20, age: 0,
+        life: 0.35 + Math.random() * 0.4, size: 0.8 + Math.random() * 1.6, u: Math.random() });
+    }
+  };
+  Engine.prototype.stepSparks = function (dt) {
+    var damp = Math.max(0, 1 - 2.2 * dt);
+    for (var i = this.sparks.length - 1; i >= 0; i--) {
+      var p = this.sparks[i]; p.age += dt;
+      if (p.age >= p.life) { this.sparks.splice(i, 1); continue; }
+      p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= damp; p.vy *= damp;
+    }
+  };
+  Engine.prototype.busy = function () { return this.pts.length >= 2 || this.sparks.length > 0; };
+
+  /* ---------- trail renderer (port of TrailRenderer.cs onto Canvas 2D) ---------- */
+  var HAS_FILTER = (function () { try { return 'filter' in document.createElement('canvas').getContext('2d'); } catch (e) { return false; } })();
+
+  function buildSegs(eng, s, minChord) {
+    var pts = eng.pts, n = pts.length, out = [];
+    if (n < 2) return out;
+    var total = 0, i;
+    for (i = 1; i < n; i++) total += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+    if (total < 0.5) return out;
+    var maxAge = 0.1 + s.linger, now = eng.now, acc = 0;
+    i = n - 1;
+    while (i > 0) {
+      var j = i - 1, d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+      while (j > 0 && d < minChord) { d += Math.hypot(pts[j].x - pts[j - 1].x, pts[j].y - pts[j - 1].y); j--; }
+      var a = pts[j], b = pts[i], u = clamp((acc + d * 0.5) / total, 0, 1);
+      acc += d;
+      var age = now - (a.t + b.t) * 0.5;
+      var alpha = (1 - clamp(age / maxAge, 0, 1)) * (1 - Math.pow(u, 1.5)) * s.opacity;
+      out.push({ x0: a.x, y0: a.y, x1: b.x, y1: b.y, w: Math.max(0.6, s.width * (1 - u * s.taper)), a: clamp(alpha, 0, 1), c: colorAt(s, u, now) });
+      i = j;
+    }
+    return out;
+  }
+
+  function line(L, x0, y0, x1, y1) { L.beginPath(); L.moveTo(x0, y0); L.lineTo(x1, y1); L.stroke(); }
+
+  // Each segment REPLACES what is under it (erase, then paint), like Skia's Src blend, so overlapping round caps never form beads.
+  function pass(L, segs, wMul, wAdd, white, aMul, black) {
+    for (var i = segs.length - 1; i >= 0; i--) {
+      var sg = segs[i], a = sg.a * aMul;
+      if (a < 0.004) continue;
+      L.lineWidth = sg.w * wMul + wAdd;
+      L.globalCompositeOperation = 'destination-out'; L.strokeStyle = '#000';
+      line(L, sg.x0, sg.y0, sg.x1, sg.y1);
+      L.globalCompositeOperation = 'source-over'; L.strokeStyle = rgba(black ? BLACK : mixWhite(sg.c, white), a);
+      line(L, sg.x0, sg.y0, sg.x1, sg.y1);
+    }
+  }
+
+  function View(canvas) {
+    this.cv = canvas; this.ctx = canvas.getContext('2d');
+    this.layer = document.createElement('canvas'); this.lctx = this.layer.getContext('2d');
+    this.strokes = document.createElement('canvas'); this.sctx = this.strokes.getContext('2d');
+    this.w = 0; this.h = 0; this.dpr = 1; this.hasStrokes = false;
+  }
+  View.prototype.resize = function () {
+    var r = this.cv.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+    if (w === this.w && h === this.h && dpr === this.dpr) return;
+    this.w = w; this.h = h; this.dpr = dpr;
+    [this.cv, this.layer, this.strokes].forEach(function (c) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); });
+    this.hasStrokes = false;
+  };
+  View.prototype.margin = function (s) { return s.width + s.glow * 3 + 8 + (s.contrast ? 4 : 0); };
+  View.prototype.drawTrail = function (eng, s) {
+    var ctx = this.ctx, L = this.lctx, dpr = this.dpr, pts = eng.pts;
+    if (pts.length < 2 && !eng.sparks.length) return;
+    var minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9, i, p;
+    for (i = 0; i < pts.length; i++) { p = pts[i]; minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x); minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y); }
+    for (i = 0; i < eng.sparks.length; i++) { p = eng.sparks[i]; minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x); minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y); }
+    var m = this.margin(s);
+    var rx = Math.max(0, Math.floor((minX - m) * dpr)), ry = Math.max(0, Math.floor((minY - m) * dpr));
+    var rr = Math.min(this.layer.width, Math.ceil((maxX + m) * dpr)), rb = Math.min(this.layer.height, Math.ceil((maxY + m) * dpr));
+    var rw = rr - rx, rh = rb - ry;
+    if (rw <= 0 || rh <= 0) return;
+
+    if (pts.length >= 2) {
+      var fine = buildSegs(eng, s, 3), coarse = buildSegs(eng, s, 7), self = this;
+      var run = function (segs, wMul, wAdd, white, aMul, blur, blend, black) {
+        L.setTransform(dpr, 0, 0, dpr, 0, 0); L.lineCap = 'round'; L.lineJoin = 'round';
+        pass(L, segs, wMul, wAdd, white, aMul, black);
+        ctx.save();
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.globalCompositeOperation = blend;
+        if (blur > 0.1 && HAS_FILTER) ctx.filter = 'blur(' + (blur * dpr).toFixed(2) + 'px)';
+        ctx.drawImage(self.layer, rx, ry, rw, rh, rx, ry, rw, rh);
+        ctx.restore();
+        L.save(); L.setTransform(1, 0, 0, 1, 0, 0); L.globalCompositeOperation = 'source-over'; L.clearRect(rx, ry, rw, rh); L.restore();
+      };
+      var g = s.glow;
+      if (g > 0.2) {
+        run(coarse, 1.0, g * 1.6, 0, 0.85, g * 0.9, 'lighter', false);
+        run(coarse, 1.5, g * 0.3, 0.1, 0.9, Math.max(0.8, g * 0.35), 'lighter', false);
+      }
+      if (s.contrast) run(fine, 1.0, 4.0, 0, 0.75, 0, 'source-over', true);
+      run(fine, 1.0, 0, 0.20, 1.0, 0, 'source-over', false);
+      run(fine, 0.45, 0, 0.85, 1.0, 0, 'source-over', false);
+    }
+    if (eng.sparks.length) {
+      ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.globalCompositeOperation = 'lighter';
+      for (i = 0; i < eng.sparks.length; i++) {
+        var sp = eng.sparks[i], f = sp.age / sp.life, fade = (1 - f) * s.opacity;
+        var c = mixWhite(colorAt(s, sp.u, eng.now), 0.5), r = sp.size * (1 - f * 0.4);
+        ctx.fillStyle = rgba(c, fade * 0.27); ctx.beginPath(); ctx.arc(sp.x, sp.y, r * 3, 0, 6.2832); ctx.fill();
+        ctx.fillStyle = rgba(c, fade); ctx.beginPath(); ctx.arc(sp.x, sp.y, r, 0, 6.2832); ctx.fill();
+      }
+      ctx.restore();
+    }
+  };
+  // finished draw-mode strokes live on their own canvas, baked one segment at a time (port of StrokeLayer.cs)
+  View.prototype.addStroke = function (x0, y0, x1, y1, dist, time, s) {
+    var c = this.sctx, dpr = this.dpr, color = strokeColor(s, dist, time), g = s.glow;
+    c.save(); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.lineCap = 'round';
+    if (g > 0.2) {
+      c.globalCompositeOperation = 'destination-over';
+      if (HAS_FILTER) c.filter = 'blur(' + (g * 0.8 * dpr).toFixed(2) + 'px)';
+      c.strokeStyle = rgba(color, 150 / 255); c.lineWidth = s.penWidth + g * 1.4;
+      line(c, x0, y0, x1, y1);
+      c.filter = 'none';
+    }
+    c.globalCompositeOperation = 'source-over';
+    c.strokeStyle = rgba(mixWhite(color, 0.35), 1); c.lineWidth = s.penWidth;
+    line(c, x0, y0, x1, y1);
+    c.restore();
+    this.hasStrokes = true;
+  };
+  View.prototype.clearStrokes = function () { if (this.hasStrokes) { this.sctx.setTransform(1, 0, 0, 1, 0, 0); this.sctx.clearRect(0, 0, this.strokes.width, this.strokes.height); } this.hasStrokes = false; };
+  View.prototype.clear = function () { this.ctx.setTransform(1, 0, 0, 1, 0, 0); this.ctx.clearRect(0, 0, this.cv.width, this.cv.height); };
+
+  /* ---------- helpers for the app window ---------- */
+  var toastTimer = 0;
+  function toast(msg) {
+    var t = $('#toast'); t.textContent = msg; t.classList.add('on');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove('on'); }, 1700);
+  }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  var FMT = {
+    px: function (v) { return Math.round(v) + 'px'; }, int: function (v) { return String(Math.round(v)); },
+    sec: function (v) { return v.toFixed(2) + 's'; }, pct: function (v) { return Math.round(v * 100) + '%'; }, two: function (v) { return v.toFixed(2); }
+  };
+  var uid = 0;
+  function sliderRow(grid, key, label, min, max, step, fmt, onChange) {
+    var id = 'hy-' + key + '-' + (uid++);
+    var l = el('label', 'l', label); l.htmlFor = id;
+    var inp = el('input'); inp.type = 'range'; inp.id = id; inp.min = min; inp.max = max; inp.step = step;
+    var v = el('span', 'v');
+    var paint = function (val) { inp.value = val; inp.style.setProperty('--p', ((val - min) / (max - min) * 100) + '%'); v.textContent = FMT[fmt](val); };
+    inp.addEventListener('input', function () { var val = parseFloat(inp.value); S[key] = val; paint(val); if (onChange) onChange(); });
+    grid.appendChild(l); grid.appendChild(inp); grid.appendChild(v);
+    ui[key] = paint; paint(S[key]);
+  }
+  function switchRow(parent, key, label, onChange) {
+    var row = el('div', 'grid sw2');
+    var id = 'hy-' + key + '-' + (uid++);
+    var l = el('label', 'l', label); l.htmlFor = id;
+    var sw = el('span', 'switch'), inp = el('input'), tr = el('span');
+    inp.type = 'checkbox'; inp.id = id; inp.setAttribute('role', 'switch');
+    sw.appendChild(inp); sw.appendChild(tr); row.appendChild(l); row.appendChild(sw); parent.appendChild(row);
+    inp.addEventListener('change', function () { S[key] = inp.checked; if (onChange) onChange(); });
+    ui[key] = function (val) { inp.checked = !!val; }; ui[key](S[key]);
+    return inp;
+  }
+  function markCustom() { S.preset = 'Custom'; $('#pvname').textContent = 'Custom'; setPressed('#presets', null); }
+  function setPressed(sel, name) {
+    document.querySelectorAll(sel + ' [data-n]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.n === name ? 'true' : 'false'); });
+  }
+
+  function applyPreset(p) {
+    S.preset = p.name; S.mode = p.mode; S.c1 = parseHex(p.c1); S.c2 = parseHex(p.c2); S.c3 = parseHex(p.c3);
+    ['width', 'length', 'glow', 'linger', 'taper', 'follow'].forEach(function (k) { S[k] = p[k]; ui[k](p[k]); });
+    S.sparks = p.sparks; ui.sparks(p.sparks);
+    $('#pvname').textContent = p.name; setPressed('#presets', p.name);
+    syncColorUi(); previewChanged();
+  }
+  function syncColorUi() {
+    setPressed('#modes', S.mode);
+    var solid = S.mode === 'solid', rainbow = S.mode === 'rainbow';
+    $('#hexrow').hidden = rainbow; $('#speedrow').hidden = !rainbow;
+    document.querySelectorAll('#hexrow label').forEach(function (lab, i) {
+      var c = [S.c1, S.c2, S.c3][i]; lab.hidden = solid && i > 0;
+      var inp = lab.querySelector('input'); if (document.activeElement !== inp) inp.value = toHex(c);
+      lab.querySelector('i').style.background = toHex(c);
+    });
+    document.querySelectorAll('#swatches [data-n]').forEach(function (b) { b.setAttribute('aria-pressed', solid && toHex(S.c1) === b.dataset.n ? 'true' : 'false'); });
+  }
+
+  /* ---------- build the window ---------- */
+  function buildWindow() {
+    var presets = $('#presets');
+    PRESETS.forEach(function (p) {
+      var b = el('button', 'chip', p.name); b.type = 'button'; b.dataset.n = p.name; b.setAttribute('aria-pressed', p.name === S.preset);
+      b.addEventListener('click', function () { applyPreset(p); }); presets.appendChild(b);
+    });
+    var sws = $('#swatches');
+    SWATCHES.forEach(function (h) {
+      var b = el('button', 'sw'); b.type = 'button'; b.dataset.n = h; b.style.background = h; b.setAttribute('aria-label', 'Use color ' + h); b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () { S.c1 = parseHex(h); S.mode = 'solid'; markCustom(); syncColorUi(); previewChanged(); }); sws.appendChild(b);
+    });
+    [['Solid', 'solid'], ['Gradient', 'gradient'], ['Rainbow', 'rainbow']].forEach(function (m) {
+      var b = el('button', 'chip', m[0]); b.type = 'button'; b.dataset.n = m[1];
+      b.addEventListener('click', function () { S.mode = m[1]; markCustom(); syncColorUi(); previewChanged(); }); $('#modes').appendChild(b);
+    });
+    var hexrow = $('#hexrow');
+    ['c1', 'c2', 'c3'].forEach(function (k, i) {
+      var lab = el('label'); var inp = el('input'); inp.type = 'text'; inp.maxLength = 7; inp.spellcheck = false; inp.setAttribute('aria-label', 'Color ' + (i + 1) + ' hex');
+      inp.addEventListener('change', function () { var c = parseHex(inp.value); if (c) { S[k] = c; markCustom(); previewChanged(); } syncColorUi(); inp.value = toHex(S[k]); });
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') inp.blur(); e.stopPropagation(); });
+      lab.appendChild(inp); lab.appendChild(el('i')); hexrow.appendChild(lab);
+    });
+    sliderRow($('#speedrow'), 'speed', 'Speed', 0, 2, 0.01, 'two', function () { markCustom(); previewChanged(); });
+    var main = $('#g-main');
+    sliderRow(main, 'width', 'Width', 1, 30, 1, 'px', function () { markCustom(); previewChanged(); });
+    sliderRow(main, 'length', 'Length', 5, 100, 1, 'int', function () { markCustom(); previewChanged(); });
+    sliderRow(main, 'glow', 'Glow', 0, 30, 1, 'px', function () { markCustom(); previewChanged(); });
+    var mo = $('#g-motion');
+    sliderRow(mo, 'linger', 'Linger', 0, 3, 0.05, 'sec', function () { markCustom(); previewChanged(); });
+    sliderRow(mo, 'taper', 'Taper', 0, 1, 0.01, 'pct', function () { markCustom(); previewChanged(); });
+    sliderRow(mo, 'follow', 'Follow', 0, 1, 0.01, 'two', function () { markCustom(); previewChanged(); });
+    sliderRow(mo, 'opacity', 'Opacity', 0.1, 1, 0.01, 'pct', function () { previewChanged(); });
+    var sw = $('#sw-effects');
+    switchRow(sw, 'sparks', 'Sparks', function () { markCustom(); previewChanged(); });
+    switchRow(sw, 'contrast', 'High contrast', function () { previewChanged(); });
+    switchRow($('#sw-general'), 'startup', 'Start with Windows', function () { toast(S.startup ? 'Would start with Windows (not in the demo)' : 'Start with Windows is off'); });
+
+    var dsw = $('#sw-draw');
+    switchRow(dsw, 'drawEnabled', 'Enable draw mode', function () { recomputeArmed(); });
+    [['Ctrl', 'mCtrl'], ['Alt', 'mAlt'], ['Shift', 'mShift'], ['Win', 'mWin']].forEach(function (m) {
+      var b = el('button', 'chip', m[0]); b.type = 'button'; b.setAttribute('aria-pressed', S[m[1]]);
+      b.addEventListener('click', function () { S[m[1]] = !S[m[1]]; b.setAttribute('aria-pressed', S[m[1]]); drawHotkeyText(); recomputeArmed(); });
+      $('#drawmods').appendChild(b);
+    });
+    sliderRow($('#g-draw'), 'penWidth', 'Pen width', 1, 30, 1, 'px');
+    switchRow($('#sw-draw2'), 'fade', 'Fade out when released');
+    switchRow($('#sw-draw2'), 'hideTrail', 'Hide the glow trail while drawing');
+    var ck = $('#clearkey');
+    ck.value = S.clearKey;
+    ck.addEventListener('input', function () { var v = ck.value.trim().slice(-1).toUpperCase(); if (v) { S.clearKey = v; } ck.value = S.clearKey; });
+    ck.addEventListener('keydown', function (e) { e.stopPropagation(); });
+    drawHotkeyText(); syncColorUi();
+  }
+  function drawHotkeyText() {
+    var parts = []; if (S.mCtrl) parts.push('Ctrl'); if (S.mAlt) parts.push('Alt'); if (S.mShift) parts.push('Shift'); if (S.mWin) parts.push('Win');
+    $('#drawtext').innerHTML = parts.length
+      ? 'Hold ' + parts.map(function (p) { return '<span class="kbd">' + p + '</span>'; }).join(' + ') + ', then hold the right mouse button and move.'
+      : 'Choose at least one key to hold.';
+  }
+
+  /* ---------- the stage: overlay + draw mode ---------- */
+  var desktop = $('#desktop'), stage = new View($('#overlay')), eng = new Engine();
+  var cursorEl = $('#fakecursor'), chip = $('#armed');
+  var mods = { ctrl: false, alt: false, shift: false, meta: false };
+  var penMode = false, armed = false, inside = false, leftAt = 0, userAt = -99;
+  var tx = 300, ty = 300, wasAuto = true;
+  var D = { down: false, x: 0, y: 0, dist: 0, fadeAt: -1, fadeDur: 0, suppressCtx: 0 };
+
+  function recomputeArmed() {
+    var need = S.mCtrl || S.mAlt || S.mShift || S.mWin;
+    var keys = need && (!S.mCtrl || mods.ctrl) && (!S.mAlt || mods.alt) && (!S.mShift || mods.shift) && (!S.mWin || mods.meta);
+    var a = running && S.drawEnabled && (penMode || keys);
+    if (a === armed) return;
+    armed = a;
+    if (a) { stage.clearStrokes(); D.fadeAt = -1; chip.textContent = penMode ? 'Pen is on' : 'Draw mode: hold the right mouse button'; chip.classList.add('on'); }
+    else {
+      chip.classList.remove('on'); D.down = false;
+      if (stage.hasStrokes) { if (S.fade) { D.fadeAt = performance.now() / 1000; D.fadeDur = 0.35 + S.linger; } else stage.clearStrokes(); }
+    }
+  }
+  function syncMods(e) { mods.ctrl = e.ctrlKey; mods.alt = e.altKey; mods.shift = e.shiftKey; mods.meta = e.metaKey; recomputeArmed(); }
+  function local(e) { var r = desktop.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+
+  window.addEventListener('keydown', function (e) {
+    syncMods(e);
+    if (running && e.ctrlKey && e.altKey && e.shiftKey && e.code === 'KeyT') { e.preventDefault(); setEnabled(!S.enabled); return; }
+    if (armed && !penMode && e.key && e.key.toUpperCase() === S.clearKey) { e.preventDefault(); stage.clearStrokes(); D.fadeAt = -1; return; }
+    if (inside && (e.key === 'Alt' || e.key === 'Control')) e.preventDefault();
+  });
+  window.addEventListener('keyup', function (e) { syncMods(e); if (inside && e.key === 'Alt') e.preventDefault(); });
+  window.addEventListener('blur', function () { mods.ctrl = mods.alt = mods.shift = mods.meta = false; recomputeArmed(); });
+
+  desktop.addEventListener('pointerenter', function () { inside = true; });
+  desktop.addEventListener('pointerleave', function () { inside = false; leftAt = performance.now() / 1000; });
+  desktop.addEventListener('pointermove', function (e) {
+    syncMods(e);
+    var events = (e.getCoalescedEvents && e.getCoalescedEvents()) || [];
+    if (!events.length) events = [e];
+    var p = local(e); tx = p.x; ty = p.y; userAt = performance.now() / 1000; inside = true;
+    if (D.down) {
+      for (var i = 0; i < events.length; i++) {
+        var q = local(events[i]), d = Math.hypot(q.x - D.x, q.y - D.y);
+        if (d < 0.5) continue;
+        stage.addStroke(D.x, D.y, q.x, q.y, D.dist, performance.now() / 1000, S);
+        D.dist += d; D.x = q.x; D.y = q.y;
+      }
+    }
+  });
+  desktop.addEventListener('pointerdown', function (e) {
+    syncMods(e);
+    var p = local(e); tx = p.x; ty = p.y; userAt = performance.now() / 1000; inside = true;
+    var interactive = e.target.closest && e.target.closest('.win,.taskbar,.menu');
+    var wants = armed && (penMode ? (e.button === 0 && !interactive) : e.button === 2);
+    if (!wants) return;
+    e.preventDefault(); D.down = true; D.x = p.x; D.y = p.y; D.dist = 0;
+    try { desktop.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
+    stage.addStroke(p.x, p.y, p.x, p.y, 0, performance.now() / 1000, S);
+  });
+  function endStroke() { if (D.down) { D.down = false; D.suppressCtx = performance.now() + 500; } }
+  desktop.addEventListener('pointerup', endStroke);
+  desktop.addEventListener('pointercancel', endStroke);
+  desktop.addEventListener('contextmenu', function (e) { if (armed || D.down || performance.now() < D.suppressCtx) e.preventDefault(); });
+
+  function setEnabled(on) {
+    S.enabled = on; eng.reset();
+    $('#master').checked = on; $('#status').textContent = on ? 'Trail is on' : 'Trail is off';
+    $('#traybtn').classList.toggle('off', !on || !running);
+    renderTrayMenu(); toast(on ? 'HyTrail trail on' : 'HyTrail trail off');
+  }
+  function setRunning(on) {
+    running = on; $('#win').hidden = !on ? true : $('#win').hidden;
+    eng.reset(); recomputeArmed();
+    $('#traybtn').classList.toggle('off', !on || !S.enabled);
+    if (on) { $('#win').hidden = false; }
+    renderTrayMenu();
+  }
+
+  /* tray + window chrome */
+  var menu = $('#traymenu'), trayBtn = $('#traybtn');
+  function renderTrayMenu() {
+    menu.innerHTML = '';
+    var add = function (label, hint, fn) {
+      var b = el('button'); b.type = 'button'; b.innerHTML = '<span>' + label + '</span>' + (hint ? '<span class="hint">' + hint + '</span>' : '');
+      b.addEventListener('click', function () { closeMenu(); fn(); }); menu.appendChild(b); return b;
+    };
+    if (!running) { add('Start HyTrail', '', function () { setRunning(true); toast('HyTrail started'); }); return; }
+    add(S.enabled ? 'Turn trail off' : 'Turn trail on', 'Ctrl+Alt+Shift+T', function () { setEnabled(!S.enabled); });
+    add('Open HyTrail', '', function () { $('#win').hidden = false; });
+    menu.appendChild(el('div', 'sep'));
+    add('Quit', '', function () { running = false; setRunning(false); toast('HyTrail quit. Open the tray menu to start it again.'); });
+  }
+  function closeMenu() { menu.hidden = true; trayBtn.setAttribute('aria-expanded', 'false'); }
+  trayBtn.addEventListener('click', function (e) { e.stopPropagation(); var open = menu.hidden; menu.hidden = !open; trayBtn.setAttribute('aria-expanded', String(open)); if (open) { var f = menu.querySelector('button'); if (f) f.focus(); } });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !e.target.closest('.tray')) closeMenu(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { closeMenu(); trayBtn.focus(); } });
+  $('#winclose').addEventListener('click', function () { $('#win').hidden = true; toast('Still running in the tray. Click the tray icon to reopen.'); });
+  $('#quit').addEventListener('click', function () { setRunning(false); toast('HyTrail quit. Open the tray menu to start it again.'); });
+  $('#master').addEventListener('change', function (e) { setEnabled(e.target.checked); });
+  document.querySelectorAll('.tab').forEach(function (t) {
+    t.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (o) { o.setAttribute('aria-selected', o === t ? 'true' : 'false'); });
+      $('#pane-trail').hidden = t.dataset.p !== 'trail'; $('#pane-draw').hidden = t.dataset.p !== 'draw';
+      $('.win-body').scrollTop = 0; previewChanged();
+    });
+  });
+  var penBtn = $('#penbtn');
+  penBtn.addEventListener('click', function () {
+    penMode = !penMode; penBtn.setAttribute('aria-pressed', penMode); desktop.classList.toggle('pen', penMode); recomputeArmed();
+    toast(penMode ? 'Pen on: drag on the desktop to draw' : 'Pen off');
+  });
+  function tick() { $('#clock').textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); }
+  tick(); setInterval(tick, 30000);
+
+  /* ---------- settings preview ---------- */
+  var pv = new View($('#pv')), peng = new Engine();
+  function previewPos(t) {
+    var w = pv.w, h = pv.h, T = 2.7, k = (t % T) / T, run = 0.74;
+    if (k > run) return { x: w * 0.9, y: h * 0.66, still: true };
+    var u = k / run; u = u * u * (3 - 2 * u);
+    var x0 = w * 0.1, y0 = h * 0.68, cx = w * 0.45, cy = h * -0.35, x1 = w * 0.9, y1 = h * 0.66;
+    return { x: (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * cx + u * u * x1, y: (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * cy + u * u * y1, restart: k < 0.02 };
+  }
+  var pvLastCycle = -1;
+  function previewFrame(now) {
+    pv.resize(); pv.clear();
+    var cyc = Math.floor(now / 2.7), p = previewPos(now);
+    if (cyc !== pvLastCycle) { pvLastCycle = cyc; peng.snap(pv.w * 0.1, pv.h * 0.68); }
+    peng.update(now, p.x, p.y, S, S.enabled && running);
+    if (S.enabled && running) pv.drawTrail(peng, S);
+    drawArrow(pv.ctx, pv.dpr, p.x, p.y);
+  }
+  function drawArrow(ctx, dpr, x, y) {
+    ctx.save(); ctx.setTransform(dpr, 0, 0, dpr, x * dpr, y * dpr); ctx.globalCompositeOperation = 'source-over';
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 15); ctx.lineTo(4, 11.6); ctx.lineTo(7, 17.5); ctx.lineTo(9.4, 16.4); ctx.lineTo(6.5, 10.6); ctx.lineTo(11.5, 10.6); ctx.closePath();
+    ctx.fillStyle = '#fff'; ctx.strokeStyle = '#000'; ctx.lineWidth = 1; ctx.fill(); ctx.stroke(); ctx.restore();
+  }
+  function previewChanged() {
+    if (!reduceMotion) return;
+    // no animation: simulate a short pass and show one frozen frame
+    pv.resize(); pv.clear(); var e = new Engine(), t = 1000, p;
+    e.snap(pv.w * 0.1, pv.h * 0.68);
+    for (var i = 0; i < 70; i++) { t += 0.016; p = previewPos(t * 0 + (i * 0.016)); e.update(t, p.x, p.y, S, true); }
+    e.now = t; pv.drawTrail(e, S); drawArrow(pv.ctx, pv.dpr, p.x, p.y);
+  }
+
+  /* ---------- main loop ---------- */
+  var stageVisible = true, pvVisible = true;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.target === desktop) stageVisible = x.isIntersecting; else pvVisible = x.isIntersecting; }); }).observe(desktop);
+    new IntersectionObserver(function (es) { es.forEach(function (x) { pvVisible = x.isIntersecting; }); }).observe($('#pv'));
+  }
+  var auto = { t: 0 };
+  function autoPos(now) {
+    var w = stage.w, h = stage.h, t = now * 0.55;
+    return { x: w * 0.5 + w * 0.36 * Math.sin(t * 1.1 + 0.6) + w * 0.06 * Math.sin(t * 3.1), y: h * 0.46 + h * 0.3 * Math.sin(t * 1.63) };
+  }
+  function stageFrame(now) {
+    stage.resize();
+    stage.clear();
+    var userLive = inside || (now - leftAt < 1.2) || (now - userAt < 0.6);
+    var useAuto = !reduceMotion && !userLive;
+    var x = tx, y = ty;
+    if (useAuto) { var a = autoPos(now); x = a.x; y = a.y; }
+    if (useAuto !== wasAuto) { eng.snap(x, y); wasAuto = useAuto; }
+    cursorEl.style.opacity = useAuto && running ? 1 : 0;
+    if (useAuto) cursorEl.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)';
+    if (D.fadeAt >= 0) {
+      var f = (now - D.fadeAt) / D.fadeDur;
+      if (f >= 1) { stage.clearStrokes(); D.fadeAt = -1; }
+    }
+    if (running && S.enabled) {
+      var emit = !(armed && S.hideTrail);
+      if (!emit) eng.reset();
+      eng.update(now, x, y, S, emit);
+      if (eng.busy()) stage.drawTrail(eng, S);
+    }
+    if (running && stage.hasStrokes) {
+      var al = D.fadeAt >= 0 ? 1 - clamp((now - D.fadeAt) / D.fadeDur, 0, 1) : 1;
+      stage.ctx.save(); stage.ctx.setTransform(1, 0, 0, 1, 0, 0); stage.ctx.globalAlpha = al; stage.ctx.drawImage(stage.strokes, 0, 0); stage.ctx.restore();
+    }
+  }
+  function frame(ts) {
+    requestAnimationFrame(frame);
+    var now = ts / 1000;
+    if (stageVisible) stageFrame(now);
+    if (pvVisible && !reduceMotion && !$('#pane-trail').hidden) previewFrame(now);
+  }
+
+  /* ---------- go ---------- */
+  buildWindow(); renderTrayMenu();
+  stage.resize(); pv.resize();
+  if ('ResizeObserver' in window) { new ResizeObserver(function () { stage.resize(); pv.resize(); previewChanged(); }).observe(desktop); }
+  previewChanged();
+  window.HyTrailDemo = { S: S, state: function () { return { armed: armed, hasStrokes: stage.hasStrokes, running: running, points: eng.pts.length, fade: D.fadeAt >= 0, enabled: S.enabled }; } };
+  requestAnimationFrame(frame);
+})();
+
+</script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (s) { return document.querySelector(s); };
+  var all = function (s) { return [].slice.call(document.querySelectorAll(s)); };
+  var make = function (tag, cls, html) { var e = document.createElement(tag); e.className = cls; e.innerHTML = html || ''; return e; };
+  var desktop = $('#desktop'), win = $('#win'), slide = $('.slide'), bar = $('.taskbar'), menu = $('#traymenu');
+  var meta = $('meta[name="theme-color"]'); if (meta) meta.content = '#0d0f1a';
+  var icon = $('.brand img').src;
+
+  /* opening screen */
+  var splash = make('div', 'splash', '<img src="' + icon + '" alt=""><span>HyTrail</span><i></i>');
+  splash.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(splash);
+  setTimeout(function () { splash.remove(); }, 1700);
+
+  /* same order as the real app: presets first, preview further down */
+  var pane = $('#pane-trail');
+  pane.querySelector('.sh').hidden = true;
+
+  /* windows */
+  slide.removeAttribute('aria-hidden');
+  var z = 5;
+  function front(w) { z = z >= 18 ? 6 : z + 1; [win, slide].forEach(function (o) { if (o !== w) o.style.zIndex = 5; }); w.style.zIndex = z; }
+  function show(w) { w.hidden = false; w.classList.remove('min'); front(w); sync(); }
+  function btn(label, text, fn) { var b = make('button', '', text); b.type = 'button'; b.setAttribute('aria-label', label); b.onclick = fn; return b; }
+  function toggleMax(w) { w.classList.toggle('max'); front(w); }
+
+  function setup(w, title) {
+    var dots = make('div', 'dots');
+    dots.appendChild(btn('Minimize window', '−', function () { w.classList.add('min'); sync(); }));
+    dots.appendChild(btn('Maximize or restore window', '□', function () { toggleMax(w); }));
+    var close = w.querySelector('#winclose') || btn('Close window', '✕', function () { w.hidden = true; sync(); });
+    close.classList.add('x'); dots.appendChild(close); title.appendChild(dots);
+    var drag = null;
+    w.addEventListener('pointerdown', function () { front(w); });
+    title.addEventListener('dblclick', function (e) { if (!e.target.closest('button')) toggleMax(w); });
+    title.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 || e.target.closest('button') || w.classList.contains('max') || innerWidth <= 860) return;
+      drag = { x: e.clientX - w.offsetLeft, y: e.clientY - w.offsetTop };
+      title.setPointerCapture(e.pointerId);
+    });
+    title.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var limit = function (v, m) { return Math.max(0, Math.min(v, m)); };
+      w.style.left = limit(e.clientX - drag.x, desktop.clientWidth - 80) + 'px';
+      w.style.top = limit(e.clientY - drag.y, desktop.clientHeight - 84) + 'px';
+    });
+    title.addEventListener('pointerup', function () { drag = null; });
+    title.addEventListener('pointercancel', function () { drag = null; });
+  }
+  setup(win, $('.win-title'));
+  setup(slide, $('.slide-bar'));
+
+  /* taskbar */
+  function task(w, img, label) {
+    var b = make('button', 'task', img + '<span>' + label + '</span>'); b.type = 'button'; b.setAttribute('aria-label', label);
+    b.onclick = function () {
+      if (w.hidden || w.classList.contains('min')) show(w);
+      else { w.classList.add('min'); sync(); }
+    };
+    return b;
+  }
+  var start = btn('Start menu', '', null); start.className = 'start';
+  bar.replaceChild(start, bar.querySelector('.start'));
+  var t1 = task(win, '<img src="' + icon + '" alt="">', 'HyTrail'), t2 = task(slide, '📄', 'Optics lesson');
+  var pen = $('#penbtn'); bar.insertBefore(t1, pen); bar.insertBefore(t2, pen);
+  function sync() {
+    t1.classList.toggle('off', win.hidden || win.classList.contains('min'));
+    t2.classList.toggle('off', slide.hidden || slide.classList.contains('min'));
+  }
+  new MutationObserver(sync).observe(win, { attributes: true, attributeFilter: ['hidden'] });
+  menu.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b && /Open|Start/.test(b.textContent)) show(win); });
+
+  /* full screen */
+  function full() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (desktop.requestFullscreen) desktop.requestFullscreen();
+    else desktop.classList.toggle('fs');
+  }
+  var fsBtn = btn('Full screen on or off', '⛶', full); fsBtn.className = 'task off';
+  bar.insertBefore(fsBtn, bar.querySelector('.tray'));
+
+  var sm = make('div', 'menu'); sm.id = 'startmenu'; sm.hidden = true;
+  [['HyTrail', function () { show(win); }], ['Optics lesson', function () { show(slide); }], ['Full screen', full]].forEach(function (i) {
+    var b = make('button', '', i[0]); b.type = 'button'; b.onclick = function () { sm.hidden = true; i[1](); }; sm.appendChild(b);
+  });
+  bar.appendChild(sm);
+  start.onclick = function () { sm.hidden = !sm.hidden; };
+  document.addEventListener('click', function (e) { if (e.target !== start && !sm.contains(e.target)) sm.hidden = true; });
+
+  /* text appears while scrolling */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+    }, { threshold: 0.1 });
+    all('.hero .lead,.hero .cta,.cta-note,.demo-head,.demo-hint li,.sec h2,.sec h3:not(li h3),.sec p:not(li p),.sec li,.tablewrap,.facts,.faq details,footer .wrap>*').forEach(function (e, i) {
+      e.classList.add('rv'); e.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(e);
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},d=$('#desktop'),bar=$('.taskbar'),sm=$('#startmenu'),win=$('#win'),slide=$('.slide');
+function mk(t,c,h){var e=document.createElement(t);e.className=c;e.innerHTML=h||'';if(t==='button')e.type='button';return e}
+function open(w){w.hidden=false;w.classList.remove('min');w.style.zIndex=12;(w===win?slide:win).style.zIndex=5}
+function preset(){var c=[].slice.call(document.querySelectorAll('#presets button'));var i=c.findIndex(function(b){return b.getAttribute('aria-pressed')==='true'});c[(i+1)%c.length].click()}
+function full(){$('[aria-label="Full screen on or off"]').click()}
+var apps=[['🌈','HyTrail',function(){open(win)}],['📄','Optics lesson',function(){open(slide)}],['🎨','Next preset',preset],['⛶','Full screen',full]];
+/* start menu */
+sm.innerHTML='';var q=mk('input','');q.placeholder='Search apps';q.setAttribute('aria-label','Search apps');sm.appendChild(q);sm.appendChild(mk('p','','Pinned'));
+var tiles=apps.map(function(a){var b=mk('button','','<i>'+a[0]+'</i>'+a[1]);b.onclick=function(){sm.hidden=true;a[2]()};sm.appendChild(b);return b});
+q.oninput=function(){tiles.forEach(function(b){b.hidden=b.textContent.toLowerCase().indexOf(q.value.toLowerCase())<0})};
+q.onkeydown=function(e){e.stopPropagation()};
+var s=mk('button','search','🔍 Search');s.onclick=function(e){e.stopPropagation();sm.hidden=false;q.focus()};bar.insertBefore(s,$('.start').nextSibling);
+/* desktop icons */
+var ic=mk('div','icons');apps.slice(0,2).concat([['🗑️','Recycle Bin',function(){var t=$('#toast');t.textContent='Recycle Bin is empty';t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1700)}]]).forEach(function(a){var b=mk('button','','<i>'+a[0]+'</i>'+a[1]);b.ondblclick=a[2];b.onkeydown=function(e){if(e.key==='Enter')a[2]()};b.onpointerup=function(e){if(e.pointerType==='touch')a[2]()};ic.appendChild(b)});d.appendChild(ic);
+/* tray, date, quick settings, right-click menu */
+var fly=mk('div','menu flyout');fly.hidden=true;d.appendChild(fly);
+function show(x,y,items){fly.innerHTML='';items.forEach(function(i){var b=mk('button','',i[0]);b.onclick=function(){fly.hidden=true;i[1]()};fly.appendChild(b)});fly.hidden=false;fly.style.left=Math.max(4,Math.min(x,d.clientWidth-fly.offsetWidth-4))+'px';fly.style.top=Math.max(4,Math.min(y,d.clientHeight-fly.offsetHeight-52))+'px'}
+var sys=mk('button','sys','📶 🔊 🔋');sys.setAttribute('aria-label','Quick settings');$('.tray').insertBefore(sys,$('#clock'));
+sys.onclick=function(e){e.stopPropagation();show(d.clientWidth,d.clientHeight,[['Trail on or off',function(){$('#master').click()}],['Next color preset',preset],['Full screen',full]])};
+function clock(){var n=new Date();$('#clock').textContent=n.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+'\n'+n.toLocaleDateString()}clock();setInterval(clock,5000);
+d.addEventListener('contextmenu',function(e){if(e.defaultPrevented||e.target.closest('.win,.slide,.taskbar,.menu'))return;e.preventDefault();var r=d.getBoundingClientRect();show(e.clientX-r.left,e.clientY-r.top,[['Open HyTrail',apps[0][2]],['Open Optics lesson',apps[1][2]],['Next color preset',preset],['Full screen',full]])});
+document.addEventListener('click',function(e){if(!fly.contains(e.target))fly.hidden=true});
+/* Windows snap: drag a title bar to the top, left or right edge */
+[[win,$('.win-title')],[slide,$('.slide-bar')]].forEach(function(p){var w=p[0],moved=false,sx=0;
+p[1].addEventListener('pointerdown',function(e){sx=e.clientX;moved=false});
+p[1].addEventListener('pointermove',function(e){if(e.buttons===1&&Math.abs(e.clientX-sx)>8)moved=true});
+p[1].addEventListener('pointerup',function(e){if(innerWidth<=860||e.target.closest('button'))return;var r=d.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+if(y<12)w.classList.add('max');else if(moved&&(x<16||x>r.width-16)){w.style.left=(x<16?0:r.width/2)+'px';w.style.top='0px';w.style.width=r.width/2+'px';w.style.height=(r.height-48)+'px'}})});
+})();
+</script>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},svg=function(d){return '<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>'};
+var win=$('#win'),tabs=$('.tabs'),tray=$('.tray'),icon=$('.brand img').src;
+win.insertBefore($('.preview'),tabs);
+[].forEach.call(document.querySelectorAll('.icons i,#startmenu i'),function(i){if(i.textContent==='🌈')i.innerHTML='<img src="'+icon+'" alt="">'});
+$('.start').innerHTML='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="#60cdff"><circle cx="7" cy="7" r="4.5"/><circle cx="17" cy="7" r="4.5"/><circle cx="7" cy="17" r="4.5"/><circle cx="17" cy="17" r="4.5"/></svg>';
+$('.search').innerHTML=svg('<circle cx="10" cy="10" r="6"/><path d="M15 15l5 5"/>')+'<span>Search</span>';
+var pen=$('#penbtn');pen.setAttribute('aria-label','Pen');pen.innerHTML=svg('<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>');
+var fs=$('[aria-label="Full screen on or off"]');fs.className='sys';fs.innerHTML=svg('<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>');
+tray.insertBefore(fs,tray.firstChild);
+$('[aria-label="Quick settings"]').innerHTML=svg('<path d="M3 9a14 14 0 0118 0M6.5 13a9 9 0 0111 0M10 17a3 3 0 014 0"/>')+svg('<path d="M4 9v6h4l5 4V5L8 9zM17 9a4 4 0 010 6"/>')+svg('<path d="M3 8h16v8H3zM22 11v2M6 11v2h9v-2z"/>');
+var desk=document.createElement('button');desk.type='button';desk.className='desk';desk.setAttribute('aria-label','Show desktop');
+desk.onclick=function(){[].forEach.call(document.querySelectorAll('.win,.slide'),function(w){if(!w.hidden&&!w.classList.contains('min'))w.querySelector('[aria-label="Minimize window"]').click()})};
+tray.appendChild(desk);
+})();
+</script>
+<script>
+(function(){
+var d=document.getElementById('desktop');
+[].forEach.call(d.querySelectorAll('.win,.slide'),function(w){
+var minW=w.id==='win'?320:280,minH=w.id==='win'?260:200;
+['n','s','e','w','nw','ne','sw','se'].forEach(function(dir){
+var h=document.createElement('div'),s=null;h.className='rz '+dir;h.setAttribute('aria-hidden','true');w.appendChild(h);
+h.addEventListener('pointerdown',function(e){if(e.button!==0)return;e.preventDefault();s={x:e.clientX,y:e.clientY,l:w.offsetLeft,t:w.offsetTop,w:w.offsetWidth,h:w.offsetHeight};h.setPointerCapture(e.pointerId)});
+h.addEventListener('pointermove',function(e){if(!s)return;
+var W=d.clientWidth,H=d.clientHeight-48,dx=e.clientX-s.x,dy=e.clientY-s.y,l=s.l,t=s.t,r=s.l+s.w,b=s.t+s.h;
+if(dir.indexOf('w')>=0)l=Math.max(0,Math.min(s.l+dx,r-minW));
+if(dir.indexOf('e')>=0)r=Math.min(W,Math.max(r+dx,l+minW));
+if(dir.indexOf('n')>=0)t=Math.max(0,Math.min(s.t+dy,b-minH));
+if(dir.indexOf('s')>=0)b=Math.min(H,Math.max(b+dy,t+minH));
+w.style.left=l+'px';w.style.top=t+'px';w.style.width=(r-l)+'px';w.style.height=(b-t)+'px'});
+var end=function(){s=null};h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end);
+});});})();
+</script>
+</body>
+</html>
